@@ -1,0 +1,2126 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ଆଗ୍ରାହାଟ ଗ୍ରାମ</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <i class="fas fa-leaf me-2"></i>
+        <span>ଆଗ୍ରାହାଟ</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">
+              <i class="fas fa-home me-2"></i>ଘର
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">
+              <i class="fas fa-info-circle me-2"></i>ଗାଁ ବିଷୟରେ
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="places.html">
+              <i class="fas fa-map-marker-alt me-2"></i>ସ୍ଥାନଗୁଡିକ
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">
+              <i class="fas fa-images me-2"></i>ଗ୍ୟାଲେରୀ
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">
+              <i class="fas fa-envelope me-2"></i>ସମ୍ପର୍କ
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Top Notice Section -->
+  <div class="top-notice-section">
+    <div class="container-fluid bg-success-subtle py-2">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Notice Icon -->
+          <div class="col-auto d-none d-md-block">
+            <div class="notice-icon-large text-success">
+              <i class="fas fa-bell fa-2x fa-shake"></i>
+            </div>
+          </div>
+
+          <!-- Notice Content -->
+          <div class="col">
+            <div class="notice-slider position-relative">
+              <div class="notice-track">
+                <div class="notice-item d-flex align-items-center gap-3">
+                  <!-- Priority Notice -->
+                  <span class="badge bg-success">
+                    <i class="fas fa-star me-1"></i>
+                    ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ | Important
+                  </span>
+                  <div class="notice-text">
+                    <marquee behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();">
+                      <span class="me-4">🏫 ନୂତନ ସରକାରୀ ହାଇସ୍କୁଲ ଉଦଘାଟନ ତା.୨୦ ରେ | New Government High School inauguration on 20th</span>
+                      <span class="me-4">💉 ଟୀକାକରଣ ଶିବିର ଆସନ୍ତା ରବିବାର | Vaccination camp next Sunday</span>
+                      <span class="me-4">🌱 ବୃକ୍ଷ ରୋପଣ ଅଭିଯାନ ଆରମ୍ଭ | Tree plantation drive starting</span>
+                      <span class="me-4">📢 ଗ୍ରାମ ସଭା ଆସନ୍ତା ଶନିବାର ସକାଳ ୯ଟାରେ | Village meeting next Saturday at 9 AM</span>
+                    </marquee>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Close Button -->
+          <div class="col-auto">
+            <button type="button" class="btn btn-sm btn-success-subtle notice-close" aria-label="Close notice">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Welcome Section -->
+  <div class="welcome-section py-4">
+    <div class="container text-center">
+      <h1 class="display-4 mb-3 welcome-title">ଆଗ୍ରାହାଟ ଗ୍ରାମକୁ ସ୍ଵାଗତ</h1>
+      <p class="lead welcome-subtitle">ଓଡ଼ିଶାର ଏକ ସୁନ୍ଦର ଓ ସମୃଦ୍ଧ ଗ୍ରାମ</p>
+    </div>
+  </div>
+
+  <!-- Hero Slideshow Section -->
+  <div class="slideshow-section position-relative">
+    <div id="villageSlideshow" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+      <!-- Progress Bar -->
+      <div class="carousel-progress">
+        <div class="progress-bar"></div>
+      </div>
+
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#villageSlideshow" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1">
+          <span class="indicator-preview">
+            <img src="2021-01-28 (1).jpg" alt="Preview">
+          </span>
+        </button>
+        <button type="button" data-bs-target="#villageSlideshow" data-bs-slide-to="1" aria-label="Slide 2">
+          <span class="indicator-preview">
+            <img src="images/temple-festival.jpg" alt="Preview">
+          </span>
+        </button>
+        <button type="button" data-bs-target="#villageSlideshow" data-bs-slide-to="2" aria-label="Slide 3">
+          <span class="indicator-preview">
+            <img src="images/farming.jpg" alt="Preview">
+          </span>
+        </button>
+        <button type="button" data-bs-target="#villageSlideshow" data-bs-slide-to="3" aria-label="Slide 4">
+          <span class="indicator-preview">
+            <img src="images/culture.jpg" alt="Preview">
+          </span>
+        </button>
+      </div>
+
+      <!-- Slides -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="carousel-image-wrapper">
+            <img src="2021-01-28 (1).jpg" class="d-block w-100" alt="ଗ୍ରାମର ଉପର ଦୃଶ୍ୟ | Aerial view of the village">
+          </div>
+          <div class="carousel-caption slide-in">
+            <span class="caption-badge mb-2">
+              <i class="fas fa-home me-2"></i>ମୁଖ୍ୟ ଦୃଶ୍ୟ | Main View
+            </span>
+            <h2 class="display-4 mb-3">ଆଗ୍ରାହାଟ ଗ୍ରାମକୁ ସ୍ଵାଗତ</h2>
+            <p class="lead mb-4">ଓଡ଼ିଶାର ଏକ ସୁନ୍ଦର ଓ ସମୃଦ୍ଧ ଗ୍ରାମ</p>
+            <a href="#about" class="btn btn-light btn-lg rounded-pill">
+              <i class="fas fa-info-circle me-2"></i>ଅଧିକ ଜାଣନ୍ତୁ | Learn More
+            </a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="carousel-image-wrapper">
+            <img src="images/temple-festival.jpg" class="d-block w-100" alt="ମନ୍ଦିର ଉତ୍ସବ | Temple Festival">
+          </div>
+          <div class="carousel-caption slide-in">
+            <span class="caption-badge mb-2">
+              <i class="fas fa-temple me-2"></i>ଧାର୍ମିକ | Religious
+            </span>
+            <h2 class="display-4 mb-3">ଜଗନ୍ନାଥ ମନ୍ଦିର</h2>
+            <p class="lead mb-4">ବାର୍ଷିକ ରଥଯାତ୍ରା ଉତ୍ସବ</p>
+            <a href="#temple" class="btn btn-light btn-lg rounded-pill">
+              <i class="fas fa-calendar-alt me-2"></i>ଉତ୍ସବ ତାଲିକା | Festival Schedule
+            </a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="carousel-image-wrapper">
+            <img src="images/farming.jpg" class="d-block w-100" alt="କୃଷି କାର୍ଯ୍ୟ | Farming">
+          </div>
+          <div class="carousel-caption slide-in">
+            <span class="caption-badge mb-2">
+              <i class="fas fa-tractor me-2"></i>କୃଷି | Agriculture
+            </span>
+            <h2 class="display-4 mb-3">ସବୁଜ କୃଷି</h2>
+            <p class="lead mb-4">ଆମ ଗ୍ରାମର ଜୀବନରେଖା</p>
+            <a href="#farming" class="btn btn-light btn-lg rounded-pill">
+              <i class="fas fa-seedling me-2"></i>କୃଷି ସମ୍ପର୍କରେ | About Farming
+            </a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="carousel-image-wrapper">
+            <img src="images/culture.jpg" class="d-block w-100" alt="ସାଂସ୍କୃତିକ କାର୍ଯ୍ୟକ୍ରମ | Cultural Program">
+          </div>
+          <div class="carousel-caption slide-in">
+            <span class="caption-badge mb-2">
+              <i class="fas fa-music me-2"></i>ସଂସ୍କୃତି | Culture
+            </span>
+            <h2 class="display-4 mb-3">ସମୃଦ୍ଧ ସଂସ୍କୃତି</h2>
+            <p class="lead mb-4">ପାରମ୍ପରିକ ନୃତ୍ୟ ଓ ସଙ୍ଗୀତ</p>
+            <a href="#culture" class="btn btn-light btn-lg rounded-pill">
+              <i class="fas fa-theater-masks me-2"></i>ସାଂସ୍କୃତିକ ଗତିବିଧି | Cultural Activities
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation arrows -->
+      <button class="carousel-control-prev custom-control" type="button" data-bs-target="#villageSlideshow" data-bs-slide="prev">
+        <span class="control-icon">
+          <i class="fas fa-chevron-left"></i>
+        </span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next custom-control" type="button" data-bs-target="#villageSlideshow" data-bs-slide="next">
+        <span class="control-icon">
+          <i class="fas fa-chevron-right"></i>
+        </span>
+        <span class="visually-hidden">Next</span>
+      </button>
+
+      <!-- Slide Counter -->
+      <div class="slide-counter">
+        <span class="current">1</span>
+        <span class="separator">/</span>
+        <span class="total">4</span>
+      </div>
+    </div>
+  </div>
+
+  <style>
+    .slideshow-section {
+      margin-bottom: 2rem;
+    }
+
+    .carousel {
+      overflow: hidden;
+      border-radius: 1rem;
+      box-shadow: 0 1rem 3rem rgba(0,0,0,0.15);
+    }
+
+    .carousel-image-wrapper {
+      position: relative;
+      height: 600px;
+      overflow: hidden;
+    }
+
+    .carousel-image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.1);
+      transition: transform 0.5s ease-out;
+    }
+
+    .carousel-item.active .carousel-image-wrapper img {
+      transform: scale(1);
+    }
+
+    .carousel-caption {
+      background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 100%);
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 4rem 2rem 2rem;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.5s ease-out;
+    }
+
+    .carousel-item.active .carousel-caption {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .caption-badge {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+      border-radius: 2rem;
+      font-size: 0.9rem;
+      color: white;
+      margin-bottom: 1rem;
+    }
+
+    .carousel-indicators {
+      bottom: 20px;
+      margin-bottom: 0;
+    }
+
+    .carousel-indicators button {
+      width: 60px;
+      height: 40px;
+      margin: 0 4px;
+      border-radius: 4px;
+      opacity: 0.7;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .indicator-preview {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .indicator-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .carousel-indicators button.active {
+      opacity: 1;
+      transform: scale(1.1);
+    }
+
+    .custom-control {
+      width: 60px;
+      height: 60px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+      border-radius: 50%;
+      opacity: 0;
+      transform: translateX(-20px);
+      transition: all 0.3s ease;
+    }
+
+    .carousel-control-next.custom-control {
+      transform: translateX(20px);
+    }
+
+    .carousel:hover .custom-control {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .control-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      color: white;
+      font-size: 1.5rem;
+    }
+
+    .slide-counter {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+      padding: 0.5rem 1rem;
+      border-radius: 2rem;
+      color: white;
+      font-size: 0.9rem;
+      z-index: 2;
+    }
+
+    .carousel-progress {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: rgba(255,255,255,0.2);
+      z-index: 2;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: #fff;
+      width: 0;
+      transition: width 5s linear;
+    }
+
+    .carousel-item.active .progress-bar {
+      width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .carousel-image-wrapper {
+        height: 400px;
+      }
+
+      .carousel-caption h2 {
+        font-size: 2rem;
+      }
+
+      .carousel-indicators button {
+        width: 40px;
+        height: 30px;
+      }
+
+      .custom-control {
+        width: 40px;
+        height: 40px;
+      }
+    }
+  </style>
+
+  <!-- Slideshow JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const carousel = document.getElementById('villageSlideshow');
+      const slideCounter = document.querySelector('.slide-counter .current');
+      const progressBar = document.querySelector('.progress-bar');
+
+      // Update slide counter and reset progress bar
+      carousel.addEventListener('slide.bs.carousel', function(e) {
+        slideCounter.textContent = e.to + 1;
+        progressBar.style.transition = 'none';
+        progressBar.style.width = '0';
+      });
+
+      // Start progress bar animation
+      carousel.addEventListener('slid.bs.carousel', function() {
+        progressBar.style.transition = 'width 5s linear';
+        progressBar.style.width = '100%';
+      });
+
+      // Initialize progress bar
+      progressBar.style.width = '100%';
+
+      // Add parallax effect to images
+      const carouselItems = document.querySelectorAll('.carousel-item');
+      carouselItems.forEach(item => {
+        const img = item.querySelector('img');
+        if (img) {
+          item.addEventListener('mousemove', function(e) {
+            const { left, top, width, height } = item.getBoundingClientRect();
+            const x = (e.clientX - left) / width - 0.5;
+            const y = (e.clientY - top) / height - 0.5;
+            
+            img.style.transform = `scale(1.1) translate(${x * 20}px, ${y * 20}px)`;
+          });
+
+          item.addEventListener('mouseleave', function() {
+            img.style.transform = 'scale(1.1)';
+          });
+        }
+      });
+    });
+  </script>
+  
+
+  <!-- Map Section -->
+  <div class="map-section py-5 bg-light">
+    <div class="container">
+      <!-- Section Header -->
+      <div class="section-header text-center mb-5">
+        <span class="badge bg-success-subtle text-success mb-2 px-3 py-2 rounded-pill">
+          <i class="fas fa-location-dot me-2"></i>ଆମ ଗାଁ ର ଅବସ୍ଥିତି
+        </span>
+        <h2 class="h1 mb-3">ମାନଚିତ୍ରରେ ଆମ ଗାଁ | Village Map</h2>
+        <p class="text-muted">ଆମ ଗାଁ ର ଅବସ୍ଥିତି ଓ ଚତୁଃପାର୍ଶ୍ୱ ଦେଖନ୍ତୁ | Explore our village location and surroundings</p>
+      </div>
+
+      <!-- Map Card -->
+      <div class="map-card bg-white rounded-4 shadow-lg p-4 border border-light">
+        <!-- Quick Stats -->
+        <div class="row g-4 mb-4">
+          <div class="col-sm-6 col-lg-3">
+            <div class="stat-card bg-success bg-opacity-10 rounded-3 p-3 h-100">
+              <div class="d-flex align-items-center">
+                <div class="stat-icon bg-success bg-opacity-25 rounded-circle p-3 me-3">
+                  <i class="fas fa-mountain text-success"></i>
+                </div>
+                <div>
+                  <h6 class="mb-1">ଉଚ୍ଚତା | Elevation</h6>
+                  <p class="h5 mb-0 text-success">45 ମିଟର</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="stat-card bg-success bg-opacity-10 rounded-3 p-3 h-100">
+              <div class="d-flex align-items-center">
+                <div class="stat-icon bg-success bg-opacity-25 rounded-circle p-3 me-3">
+                  <i class="fas fa-temperature-half text-success"></i>
+                </div>
+                <div>
+                  <h6 class="mb-1">ତାପମାତ୍ରା | Temperature</h6>
+                  <p class="h5 mb-0 text-success">32°C</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="stat-card bg-success bg-opacity-10 rounded-3 p-3 h-100">
+              <div class="d-flex align-items-center">
+                <div class="stat-icon bg-success bg-opacity-25 rounded-circle p-3 me-3">
+                  <i class="fas fa-map-marker-alt text-success"></i>
+                </div>
+                <div>
+                  <h6 class="mb-1">ଅକ୍ଷାଂଶ | Latitude</h6>
+                  <p class="h5 mb-0 text-success">20.55°N</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="stat-card bg-success bg-opacity-10 rounded-3 p-3 h-100">
+              <div class="d-flex align-items-center">
+                <div class="stat-icon bg-success bg-opacity-25 rounded-circle p-3 me-3">
+                  <i class="fas fa-location-crosshairs text-success"></i>
+                </div>
+                <div>
+                  <h6 class="mb-1">ଦ୍ରାଘିମା | Longitude</h6>
+                  <p class="h5 mb-0 text-success">85.89°E</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Controls -->
+        <div class="map-controls mb-4">
+          <div class="row g-3">
+            <div class="col-md-8">
+              <!-- View Type Buttons -->
+              <div class="d-flex flex-wrap gap-2">
+                <button type="button" class="btn btn-success btn-lg active px-4" id="satelliteView">
+                  <i class="fas fa-satellite me-2"></i>
+                  ଉପଗ୍ରହ ଦୃଶ୍ୟ | Satellite
+                </button>
+                <button type="button" class="btn btn-outline-success btn-lg px-4" id="terrainView">
+                  <i class="fas fa-map me-2"></i>
+                  ଭୂ-ପ୍ରକୃତି | Terrain
+                </button>
+                <button type="button" class="btn btn-outline-success btn-lg px-4" id="roadView">
+                  <i class="fas fa-road me-2"></i>
+                  ରାସ୍ତା ଦୃଶ୍ୟ | Road
+                </button>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="d-flex gap-2 justify-content-md-end">
+                <!-- Zoom Controls -->
+                <button type="button" class="btn btn-outline-success btn-lg" id="zoomIn">
+                  <i class="fas fa-search-plus"></i>
+                </button>
+                <button type="button" class="btn btn-outline-success btn-lg" id="zoomOut">
+                  <i class="fas fa-search-minus"></i>
+                </button>
+                <!-- Open in Google Maps -->
+                <a href="https://www.google.com/maps?ll=20.554375,85.896685&z=15&t=h&hl=en&gl=IN&mapclient=embed&q=Agrahat,+Odisha" 
+                   target="_blank" 
+                   class="btn btn-success btn-lg">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Frame -->
+        <div class="map-wrapper rounded-4 overflow-hidden shadow-lg position-relative">
+          <!-- Loading Overlay -->
+          <div class="map-loading-overlay position-absolute w-100 h-100 bg-light d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-success" role="status">
+              <span class="visually-hidden">Loading...</span>
+            </div>
+          </div>
+          <iframe
+               id="mapFrame"
+               src="https://www.google.com/maps/embed?
+               pb=!1m18!1m12!1m3!1d18426.174319795566!2d85.89668521332092!3d20.554374737429836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a191368fba62e39%3A0x1eb813f55940fa34!2sAgrahat%2C%20Odisha%20754028!5e1!3m2!1sen!2sin!4v1755068796476!5m2!1sen!2sin"
+               width="100%"
+               height="500"
+               style="border:0;"
+               allowfullscreen=""
+               loading="lazy"
+               referrerpolicy="no-referrer-when-downgrade">
+           </iframe>
+
+
+
+        </div>
+
+        <!-- Map Legend -->
+        <div class="map-legend mt-4">
+          <div class="row g-3">
+            <div class="col-sm-6 col-lg-3">
+              <div class="legend-item d-flex align-items-center">
+                <i class="fas fa-home text-success me-2"></i>
+                <span>ଆବାସିକ ଅଞ୍ଚଳ | Residential Area</span>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="legend-item d-flex align-items-center">
+                <i class="fas fa-tree text-success me-2"></i>
+                <span>କୃଷି ଭୂମି | Agricultural Land</span>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="legend-item d-flex align-items-center">
+                <i class="fas fa-road text-success me-2"></i>
+                <span>ପ୍ରମୁଖ ରାସ୍ତା | Main Roads</span>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="legend-item d-flex align-items-center">
+                <i class="fas fa-water text-success me-2"></i>
+                <span>ଜଳ ଉତ୍ସ | Water Bodies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add this to your existing JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+    
+      const mapFrame = document.getElementById('mapFrame');
+      const loadingOverlay = document.querySelector('.map-loading-overlay');
+    
+      // Full working Google Maps embed URL for Agrahat — note the %s placeholder for view type
+      const baseEmbedURL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18426.174319795566!2d85.89668521332092!3d20.554374737429836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a191368fba62e39%3A0x1eb813f55940fa34!2sAgrahat%2C%20Odisha%20754028!5e%s!3m2!1sen!2sin!4v1755068796476!5m2!1sen!2sin";
+    
+      // Map view type codes used in Google Maps embed
+      const viewCodes = {
+        satelliteView: "1", // Satellite
+        roadView: "0",      // Road
+        terrainView: "4"    // Terrain
+      };
+    
+      let currentView = "1"; // default satellite
+      let zoomLevel = 15;
+      const maxZoom = 20;
+      const minZoom = 10;
+    
+      // Switch view type
+      Object.keys(viewCodes).forEach(viewId => {
+        const button = document.getElementById(viewId);
+        if (button) {
+          button.addEventListener('click', function() {
+            // Update active button styling
+            document.querySelectorAll('[id$="View"]').forEach(btn => {
+              btn.classList.remove('active', 'btn-success');
+              btn.classList.add('btn-outline-success');
+            });
+            this.classList.add('active', 'btn-success');
+            this.classList.remove('btn-outline-success');
+    
+            // Change view mode
+            currentView = viewCodes[viewId];
+            updateMap();
+          });
+        }
+      });
+    
+      // Handle zoom buttons
+      document.getElementById('zoomIn')?.addEventListener('click', function() {
+        if (zoomLevel < maxZoom) {
+          zoomLevel++;
+          updateMap();
+        }
+      });
+    
+      document.getElementById('zoomOut')?.addEventListener('click', function() {
+        if (zoomLevel > minZoom) {
+          zoomLevel--;
+          updateMap();
+        }
+      });
+    
+      // Update iframe URL
+      function updateMap() {
+        if (loadingOverlay) loadingOverlay.style.display = 'flex';
+        mapFrame.src = `${baseEmbedURL.replace('%s', currentView)}&z=${zoomLevel}`;
+      }
+    
+      // Hide loader on map load
+      mapFrame.addEventListener('load', function() {
+        if (loadingOverlay) loadingOverlay.style.display = 'none';
+      });
+    
+    });
+  </script>
+    
+
+  <style>
+    .map-section {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .map-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 100%;
+      background: linear-gradient(45deg, rgba(40, 167, 69, 0.05) 0%, rgba(40, 167, 69, 0.1) 100%);
+      z-index: 0;
+    }
+
+    .map-card {
+      position: relative;
+      z-index: 1;
+      transition: all 0.3s ease;
+    }
+
+    .stat-icon {
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stat-card {
+      transition: all 0.3s ease;
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    }
+
+    .btn {
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .map-loading-overlay {
+      background: rgba(255, 255, 255, 0.9);
+      z-index: 1000;
+    }
+
+    .legend-item {
+      padding: 0.5rem;
+      border-radius: 0.5rem;
+      background: rgba(40, 167, 69, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    .legend-item:hover {
+      background: rgba(40, 167, 69, 0.1);
+      transform: translateX(5px);
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      } 
+    }
+  </style>
+
+  <!-- Notice Section -->
+  <div class="notice-section py-5">
+    <div class="container">
+      <!-- Section Header -->
+      <div class="section-header text-center mb-5">
+        <span class="badge bg-success-subtle text-success mb-2 px-3 py-2 rounded-pill animate-bounce">
+          <i class="fas fa-bullhorn me-2"></i>ସୂଚନା ଓ ଘୋଷଣା
+        </span>
+        <h2 class="h1 mb-3">ସମ୍ପ୍ରତି ସୂଚନା | Recent Notices</h2>
+        <p class="text-muted">ଗ୍ରାମର ସମସ୍ତ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସୂଚନା ଏବଂ ଘୋଷଣା | Important announcements and updates from our village</p>
+        
+        <!-- Quick Filter Buttons -->
+        <div class="notice-filters mt-4">
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <button type="button" class="btn btn-success btn-sm px-3 rounded-pill active" data-filter="all">
+              <i class="fas fa-th-large me-2"></i>ସମସ୍ତ | All
+            </button>
+            <button type="button" class="btn btn-outline-success btn-sm px-3 rounded-pill" data-filter="education">
+              <i class="fas fa-graduation-cap me-2"></i>ଶିକ୍ଷା | Education
+            </button>
+            <button type="button" class="btn btn-outline-success btn-sm px-3 rounded-pill" data-filter="health">
+              <i class="fas fa-heart me-2"></i>ସ୍ୱାସ୍ଥ୍ୟ | Health
+            </button>
+            <button type="button" class="btn btn-outline-success btn-sm px-3 rounded-pill" data-filter="development">
+              <i class="fas fa-chart-line me-2"></i>ବିକାଶ | Development
+            </button>
+            <button type="button" class="btn btn-outline-success btn-sm px-3 rounded-pill" data-filter="general">
+              <i class="fas fa-bell me-2"></i>ସାଧାରଣ | General
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice-wrapper">
+        <div class="row g-4">
+          <!-- Education Notices -->
+          <div class="col-md-6 notice-category-wrapper" data-category="education">
+            <div class="notice-category h-100 bg-white p-4 rounded-4 shadow-sm hover-shadow">
+              <div class="category-header d-flex align-items-center mb-4">
+                <div class="category-icon bg-success bg-opacity-10 p-3 rounded-circle me-3">
+                  <i class="fas fa-graduation-cap text-success fa-lg"></i>
+                </div>
+                <h4 class="h5 mb-0">ଶିକ୍ଷା | Education</h4>
+              </div>
+              <div class="notice-list">
+                <div class="notice-item mb-3 p-3 rounded-3 bg-success bg-opacity-5 hover-lift">
+                  <div class="d-flex">
+                    <div class="notice-indicator me-3">
+                      <i class="fas fa-circle-check text-success"></i>
+                    </div>
+                    <div class="notice-content">
+                      <h6 class="mb-1">📚 ନୂତନ ପାଠାଗାର ଉଦଘାଟନ</h6>
+                      <p class="mb-2 text-muted small">New library inauguration</p>
+                      <div class="notice-meta d-flex align-items-center">
+                        <span class="badge bg-success-subtle text-success me-2">
+                          <i class="fas fa-calendar-alt me-1"></i>
+                          ତା.୧୫ରେ | 15th
+                        </span>
+                        <span class="badge bg-success-subtle text-success">
+                          <i class="fas fa-clock me-1"></i>
+                          ସକାଳ ୧୦ଟା | 10 AM
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="notice-item mb-3 p-3 rounded-3 bg-success bg-opacity-5 hover-lift">
+                  <div class="d-flex">
+                    <div class="notice-indicator me-3">
+                      <i class="fas fa-circle-check text-success"></i>
+                    </div>
+                    <div class="notice-content">
+                      <h6 class="mb-1">🏫 ନୂତନ ସରକାରୀ ହାଇସ୍କୁଲ ଉଦଘାଟନ</h6>
+                      <p class="mb-2 text-muted small">New Government High School inauguration</p>
+                      <div class="notice-meta d-flex align-items-center">
+                        <span class="badge bg-success-subtle text-success me-2">
+                          <i class="fas fa-calendar-alt me-1"></i>
+                          ତା.୨୦ରେ | 20th
+                        </span>
+                        <span class="badge bg-success-subtle text-success">
+                          <i class="fas fa-clock me-1"></i>
+                          ସକାଳ ୯ଟା | 9 AM
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Health Notices -->
+          <div class="col-md-6 notice-category-wrapper" data-category="health">
+            <div class="notice-category h-100 bg-white p-4 rounded-4 shadow-sm hover-shadow">
+              <div class="category-header d-flex align-items-center mb-4">
+                <div class="category-icon bg-success bg-opacity-10 p-3 rounded-circle me-3">
+                  <i class="fas fa-heart text-success fa-lg"></i>
+                </div>
+                <h4 class="h5 mb-0">ସ୍ୱାସ୍ଥ୍ୟ | Health</h4>
+              </div>
+              <div class="notice-list">
+                <div class="notice-item mb-3 p-3 rounded-3 bg-success bg-opacity-5 hover-lift">
+                  <div class="d-flex">
+                    <div class="notice-indicator me-3">
+                      <i class="fas fa-circle-check text-success"></i>
+                    </div>
+                    <div class="notice-content">
+                      <h6 class="mb-1">💉 ଟୀକାକରଣ ଶିବିର</h6>
+                      <p class="mb-2 text-muted small">Vaccination camp</p>
+                      <div class="notice-meta d-flex align-items-center">
+                        <span class="badge bg-success-subtle text-success me-2">
+                          <i class="fas fa-calendar-alt me-1"></i>
+                          ଆସନ୍ତା ରବିବାର | Next Sunday
+                        </span>
+                        <span class="badge bg-success-subtle text-success">
+                          <i class="fas fa-map-marker-alt me-1"></i>
+                          PHC ଆଗ୍ରାହାଟ
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="notice-item mb-3 p-3 rounded-3 bg-success bg-opacity-5 hover-lift">
+                  <div class="d-flex">
+                    <div class="notice-indicator me-3">
+                      <i class="fas fa-circle-check text-success"></i>
+                    </div>
+                    <div class="notice-content">
+                      <h6 class="mb-1">🏥 ମାଗଣା ସ୍ୱାସ୍ଥ୍ୟ ପରୀକ୍ଷା ଶିବିର</h6>
+                      <p class="mb-2 text-muted small">Free health checkup camp</p>
+                      <div class="notice-meta d-flex align-items-center">
+                        <span class="badge bg-success-subtle text-success me-2">
+                          <i class="fas fa-calendar-alt me-1"></i>
+                          ତା.୨୫ରେ | 25th
+                        </span>
+                        <span class="badge bg-success-subtle text-success">
+                          <i class="fas fa-clock me-1"></i>
+                          ସକାଳ ୮ଟା - ସନ୍ଧ୍ୟା ୪ଟା
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Development Notices -->
+          <div class="col-md-6 notice-category-wrapper" data-category="development">
+            <div class="notice-category h-100 bg-white p-4 rounded-4 shadow-sm hover-shadow">
+              <div class="category-header d-flex align-items-center mb-4">
+                <div class="category-icon bg-success bg-opacity-10 p-3 rounded-circle me-3">
+                  <i class="fas fa-chart-line text-success fa-lg"></i>
+                </div>
+                <h4 class="h5 mb-0">ବିକାଶ | Development</h4>
+              </div>
+              <div class="notice-list">
+                <div class="notice-item mb-3 p-3 rounded-3 bg-success bg-opacity-5 hover-lift">
+                  <div class="d-flex">
+                    <div class="notice-indicator me-3">
+                      <i class="fas fa-circle-check text-success"></i>
+                    </div>
+                    <div class="notice-content">
+                      <h6 class="mb-1">🌱 ବୃକ୍ଷ ରୋପଣ ଅଭିଯାନ</h6>
+                      <p class="mb-2 text-muted small">Tree plantation drive</p>
+                      <div class="notice-meta d-flex align-items-center">
+                        <span class="badge bg-success-subtle text-success me-2">
+                          <i class="fas fa-calendar-alt me-1"></i>
+                          ଆରମ୍ଭ | Starting
+                        </span>
+                        <span class="badge bg-success-subtle text-success">
+                          <i class="fas fa-users me-1"></i>
+                          ସମସ୍ତଙ୍କ ସହଯୋଗ ଆବଶ୍ୟକ
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="notice-item mb-3 p-3 rounded-3 bg-success bg-opacity-5 hover-lift">
+                  <div class="d-flex">
+                    <div class="notice-indicator me-3">
+                      <i class="fas fa-circle-check text-success"></i>
+                    </div>
+                    <div class="notice-content">
+                      <h6 class="mb-1">🌱 ସ୍ୱଚ୍ଛ ଭାରତ ଅଭିଯାନ</h6>
+                      <p class="mb-2 text-muted small">Swachh Bharat drive</p>
+                      <div class="notice-meta d-flex align-items-center">
+                        <span class="badge bg-success-subtle text-success me-2">
+                          <i class="fas fa-calendar-alt me-1"></i>
+                          ଆସନ୍ତା ଶନିବାର | Next Saturday
+                        </span>
+                        <span class="badge bg-success-subtle text-success">
+                          <i class="fas fa-clock me-1"></i>
+                          ସକାଳ ୭ଟା | 7 AM
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- General Notices -->
+          <div class="col-md-6 notice-category-wrapper" data-category="general">
+            <div class="notice-category h-100 bg-white p-4 rounded-4 shadow-sm hover-shadow">
+              <div class="category-header d-flex align-items-center mb-4">
+                <div class="category-icon bg-success bg-opacity-10 p-3 rounded-circle me-3">
+                  <i class="fas fa-bell text-success fa-lg"></i>
+                </div>
+                <h4 class="h5 mb-0">ସାଧାରଣ | General</h4>
+              </div>
+              <div class="notice-list">
+                <div class="notice-item mb-3 p-3 rounded-3 bg-success bg-opacity-5 hover-lift">
+                  <div class="d-flex">
+                    <div class="notice-indicator me-3">
+                      <i class="fas fa-circle-check text-success"></i>
+                    </div>
+                    <div class="notice-content">
+                      <h6 class="mb-1">🌟 ଗ୍ରାମ ସଭା</h6>
+                      <p class="mb-2 text-muted small">Village meeting</p>
+                      <div class="notice-meta d-flex align-items-center">
+                        <span class="badge bg-success-subtle text-success me-2">
+                          <i class="fas fa-calendar-alt me-1"></i>
+                          ଆସନ୍ତା ରବିବାର | Next Sunday
+                        </span>
+                        <span class="badge bg-success-subtle text-success">
+                          <i class="fas fa-clock me-1"></i>
+                          ସକାଳ ୯ଟା | 9 AM
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="notice-item mb-3 p-3 rounded-3 bg-success bg-opacity-5 hover-lift">
+                  <div class="d-flex">
+                    <div class="notice-indicator me-3">
+                      <i class="fas fa-circle-check text-success"></i>
+                    </div>
+                    <div class="notice-content">
+                      <h6 class="mb-1">📢 ନୂତନ ରାସନ କାର୍ଡ</h6>
+                      <p class="mb-2 text-muted small">New ration card applications</p>
+                      <div class="notice-meta d-flex align-items-center">
+                        <span class="badge bg-success-subtle text-success me-2">
+                          <i class="fas fa-calendar-alt me-1"></i>
+                          ଆବେଦନ ଆରମ୍ଭ | Applications Open
+                        </span>
+                        <span class="badge bg-success-subtle text-success">
+                          <i class="fas fa-info-circle me-1"></i>
+                          ସମସ୍ତ ଦସ୍ତାବିଜ ଆଣିବେ
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <style>
+    .notice-section {
+      position: relative;
+      background: linear-gradient(45deg, rgba(40, 167, 69, 0.05) 0%, rgba(40, 167, 69, 0.1) 100%);
+    }
+
+    .notice-category-wrapper {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.5s ease-out forwards;
+      transition: all 0.5s ease;
+    }
+
+    .notice-category-wrapper.hidden {
+      display: none;
+    }
+
+    .notice-category-wrapper:nth-child(1) { animation-delay: 0.1s; }
+    .notice-category-wrapper:nth-child(2) { animation-delay: 0.2s; }
+    .notice-category-wrapper:nth-child(3) { animation-delay: 0.3s; }
+    .notice-category-wrapper:nth-child(4) { animation-delay: 0.4s; }
+
+    .hover-shadow {
+      transition: all 0.3s ease;
+    }
+
+    .hover-shadow:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    }
+
+    .hover-lift {
+      transition: all 0.2s ease;
+    }
+
+    .hover-lift:hover {
+      transform: translateY(-2px);
+      background-color: rgba(40, 167, 69, 0.1) !important;
+    }
+
+    .notice-item {
+      border-left: 3px solid transparent;
+      transition: all 0.3s ease;
+    }
+
+    .notice-item:hover {
+      border-left-color: #198754;
+    }
+
+    .category-icon {
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .notice-meta {
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .notice-filters .btn {
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .notice-filters .btn::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: -100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: 0.5s;
+    }
+
+    .notice-filters .btn:hover::after {
+      left: 100%;
+    }
+
+    .animate-bounce {
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+      }
+      40% {
+        transform: translateY(-5px);
+      }
+      60% {
+        transform: translateY(-3px);
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: -1000px 0;
+      }
+      100% {
+        background-position: 1000px 0;
+      }
+    }
+
+    .notice-category.loading {
+      position: relative;
+    }
+
+    .notice-category.loading::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+      background-size: 1000px 100%;
+      animation: shimmer 2s infinite linear;
+    }
+  </style>
+
+  <!-- Notice Filter JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const filterButtons = document.querySelectorAll('.notice-filters [data-filter]');
+      const noticeCategories = document.querySelectorAll('.notice-category-wrapper');
+
+      filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+          const filter = this.dataset.filter;
+
+          // Update active button state
+          filterButtons.forEach(btn => {
+            btn.classList.remove('btn-success');
+            btn.classList.add('btn-outline-success');
+          });
+          this.classList.remove('btn-outline-success');
+          this.classList.add('btn-success');
+
+          // Show loading state
+          noticeCategories.forEach(category => {
+            category.querySelector('.notice-category').classList.add('loading');
+          });
+
+          // Filter notices with animation
+          setTimeout(() => {
+            noticeCategories.forEach(category => {
+              const categoryType = category.dataset.category;
+              if (filter === 'all' || categoryType === filter) {
+                category.classList.remove('hidden');
+                category.style.opacity = '1';
+                category.style.transform = 'translateY(0)';
+              } else {
+                category.classList.add('hidden');
+                category.style.opacity = '0';
+                category.style.transform = 'translateY(20px)';
+              }
+              category.querySelector('.notice-category').classList.remove('loading');
+            });
+          }, 300);
+        });
+      });
+
+      // Add hover effect to notice items
+      const noticeItems = document.querySelectorAll('.notice-item');
+      noticeItems.forEach(item => {
+        item.addEventListener('mouseenter', function() {
+          this.style.transform = 'translateX(5px)';
+        });
+        item.addEventListener('mouseleave', function() {
+          this.style.transform = 'translateX(0)';
+        });
+      });
+    });
+  </script>
+
+  <!-- Village Leaders Section -->
+  <div class="leaders-section py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">
+        <i class="fas fa-users text-success me-2"></i>
+        ଗ୍ରାମର ନେତୃତ୍ୱ | Village Leadership
+      </h2>
+      <div class="row g-4 justify-content-center">
+        <!-- Sarpanch Card -->
+        <div class="col-md-6">
+          <div class="leader-card h-100 bg-light rounded-4 p-4 shadow-sm">
+            <div class="row align-items-center">
+              <div class="col-auto">
+                <div class="leader-image">
+                  <img src="images/sarpanch.jpg" alt="ସରପଞ୍ଚ | Sarpanch" class="rounded-circle shadow-sm">
+                  <div class="leader-badge">
+                    <i class="fas fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="leader-info">
+                  <h3 class="h4 mb-1">ରମେଶ ଚନ୍ଦ୍ର ସାହୁ</h3>
+                  <p class="text-success mb-2">
+                    <i class="fas fa-gavel me-2"></i>
+                    ସରପଞ୍ଚ | Sarpanch
+                  </p>
+                  <div class="leader-contact">
+                    <p class="mb-1">
+                      <i class="fas fa-phone-alt me-2 text-success"></i>
+                      <a href="tel:+919876543210" class="text-decoration-none text-dark">+91 98765-43210</a>
+                    </p>
+                    <p class="mb-0">
+                      <i class="fas fa-envelope me-2 text-success"></i>
+                      <a href="mailto:sarpanch@agrahat.in" class="text-decoration-none text-dark">sarpanch@agrahat.in</a>
+                    </p>
+                  </div>
+                  <div class="leader-stats mt-3">
+                    <span class="badge bg-success-subtle text-success me-2">
+                      <i class="fas fa-calendar-alt me-1"></i>
+                      ୨୦୨୨-୨୭
+                    </span>
+                    <span class="badge bg-success-subtle text-success">
+                      <i class="fas fa-clock me-1"></i>
+                      କାର୍ଯ୍ୟକାଳ ଚାଲୁଛି
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Naib Sarpanch Card -->
+        <div class="col-md-6">
+          <div class="leader-card h-100 bg-light rounded-4 p-4 shadow-sm">
+            <div class="row align-items-center">
+              <div class="col-auto">
+                <div class="leader-image">
+                  <img src="images/naib-sarpanch.jpg" alt="ନାଏବ ସରପଞ୍ଚ | Naib Sarpanch" class="rounded-circle shadow-sm">
+                  <div class="leader-badge">
+                    <i class="fas fa-award"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="leader-info">
+                  <h3 class="h4 mb-1">ସୁନୀତା ପ୍ରଧାନ</h3>
+                  <p class="text-success mb-2">
+                    <i class="fas fa-user-tie me-2"></i>
+                    ନାଏବ ସରପଞ୍ଚ | Naib Sarpanch
+                  </p>
+                  <div class="leader-contact">
+                    <p class="mb-1">
+                      <i class="fas fa-phone-alt me-2 text-success"></i>
+                      <a href="tel:+919876543211" class="text-decoration-none text-dark">+91 98765-43211</a>
+                    </p>
+                    <p class="mb-0">
+                      <i class="fas fa-envelope me-2 text-success"></i>
+                      <a href="mailto:naib.sarpanch@agrahat.in" class="text-decoration-none text-dark">naib.sarpanch@agrahat.in</a>
+                    </p>
+                  </div>
+                  <div class="leader-stats mt-3">
+                    <span class="badge bg-success-subtle text-success me-2">
+                      <i class="fas fa-calendar-alt me-1"></i>
+                      ୨୦୨୨-୨୭
+                    </span>
+                    <span class="badge bg-success-subtle text-success">
+                      <i class="fas fa-clock me-1"></i>
+                      କାର୍ଯ୍ୟକାଳ ଚାଲୁଛି
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ward Members Section -->
+  <div class="ward-members-section py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">
+        <i class="fas fa-users-cog text-success me-2"></i>
+        ୱାର୍ଡ ସଦସ୍ୟ | Ward Members
+      </h2>
+      
+      <!-- Ward Tabs -->
+      <ul class="nav nav-pills mb-4 justify-content-center ward-tabs" id="wardTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="ward-1-6-tab" data-bs-toggle="pill" data-bs-target="#ward-1-6" type="button" role="tab">
+            ୱାର୍ଡ ୧-୬
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="ward-7-12-tab" data-bs-toggle="pill" data-bs-target="#ward-7-12" type="button" role="tab">
+            ୱାର୍ଡ ୭-୧୨
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="ward-13-18-tab" data-bs-toggle="pill" data-bs-target="#ward-13-18" type="button" role="tab">
+            ୱାର୍ଡ ୧୩-୧୮
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="ward-19-23-tab" data-bs-toggle="pill" data-bs-target="#ward-19-23" type="button" role="tab">
+            ୱାର୍ଡ ୧୯-୨୩
+          </button>
+        </li>
+      </ul>
+
+      <!-- Tab Content -->
+      <div class="tab-content" id="wardTabsContent">
+        <!-- Wards 1-6 -->
+        <div class="tab-pane fade show active" id="ward-1-6" role="tabpanel">
+          <div class="row g-4">
+            <!-- Ward 1 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-1.jpg" alt="ୱାର୍ଡ ୧ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ରାଜେଶ କୁମାର ସାହୁ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543201" class="text-decoration-none text-dark">+91 98765-43201</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 2 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-2.jpg" alt="ୱାର୍ଡ ୨ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୨</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ପ୍ରମିଳା ନାୟକ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୨
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543202" class="text-decoration-none text-dark">+91 98765-43202</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 3 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-3.jpg" alt="ୱାର୍ଡ ୩ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୩</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ବିଶ୍ୱନାଥ ମହାପାତ୍ର</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୩
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543203" class="text-decoration-none text-dark">+91 98765-43203</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 4 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-4.jpg" alt="ୱାର୍ଡ ୪ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୪</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ସରସ୍ୱତୀ ପଣ୍ଡା</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୪
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543204" class="text-decoration-none text-dark">+91 98765-43204</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 5 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-5.jpg" alt="ୱାର୍ଡ ୫ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୫</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ଦିଲୀପ କୁମାର ବେହେରା</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୫
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543205" class="text-decoration-none text-dark">+91 98765-43205</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 6 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-6.jpg" alt="ୱାର୍ଡ ୬ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୬</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ମମତା ମିଶ୍ର</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୬
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543206" class="text-decoration-none text-dark">+91 98765-43206</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wards 7-12 -->
+        <div class="tab-pane fade" id="ward-7-12" role="tabpanel">
+          <div class="row g-4">
+            <!-- Ward 7 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-7.jpg" alt="ୱାର୍ଡ ୭ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୭</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ପ୍ରଭାତ କୁମାର ଦାସ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୭
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543207" class="text-decoration-none text-dark">+91 98765-43207</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 8 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-8.jpg" alt="ୱାର୍ଡ ୮ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୮</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ଅନିତା ରାଉତ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୮
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543208" class="text-decoration-none text-dark">+91 98765-43208</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 9 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-9.jpg" alt="ୱାର୍ଡ ୯ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୯</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ବିଜୟ କୁମାର ଦାଶ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୯
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543209" class="text-decoration-none text-dark">+91 98765-43209</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 10 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-10.jpg" alt="ୱାର୍ଡ ୧୦ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧୦</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ସୁଚିତ୍ରା ପରିଡା</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧୦
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543210" class="text-decoration-none text-dark">+91 98765-43210</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 11 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-11.jpg" alt="ୱାର୍ଡ ୧୧ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧୧</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ରବୀନ୍ଦ୍ର ନାଥ ସାହୁ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧୧
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543211" class="text-decoration-none text-dark">+91 98765-43211</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 12 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-12.jpg" alt="ୱାର୍ଡ ୧୨ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧୨</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ଲକ୍ଷ୍ମୀପ୍ରିୟା ମହାନ୍ତି</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧୨
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543212" class="text-decoration-none text-dark">+91 98765-43212</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wards 13-18 -->
+        <div class="tab-pane fade" id="ward-13-18" role="tabpanel">
+          <div class="row g-4">
+            <!-- Ward 13 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-13.jpg" alt="ୱାର୍ଡ ୧୩ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧୩</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ସୁନୀତା ପଟ୍ଟନାୟକ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧୩
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543213" class="text-decoration-none text-dark">+91 98765-43213</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 14 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-14.jpg" alt="ୱାର୍ଡ ୧୪ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧୪</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ଗୋପାଳ କୃଷ୍ଣ ସ୍ୱାଇଁ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧୪
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543214" class="text-decoration-none text-dark">+91 98765-43214</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 15 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-15.jpg" alt="ୱାର୍ଡ ୧୫ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧୫</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ମାଧବୀ ଲତା ଦାସ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧୫
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543215" class="text-decoration-none text-dark">+91 98765-43215</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 16 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-16.jpg" alt="ୱାର୍ଡ ୧୬ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧୬</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ନିରଞ୍ଜନ ପ୍ରଧାନ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧୬
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543216" class="text-decoration-none text-dark">+91 98765-43216</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 17 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-17.jpg" alt="ୱାର୍ଡ ୧୭ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧୭</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ସବିତା ମିଶ୍ର</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧୭
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543217" class="text-decoration-none text-dark">+91 98765-43217</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 18 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-18.jpg" alt="ୱାର୍ଡ ୧୮ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧୮</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ପ୍ରଶାନ୍ତ କୁମାର ନାୟକ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧୮
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543218" class="text-decoration-none text-dark">+91 98765-43218</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wards 19-23 -->
+        <div class="tab-pane fade" id="ward-19-23" role="tabpanel">
+          <div class="row g-4">
+            <!-- Ward 19 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-19.jpg" alt="ୱାର୍ଡ ୧୯ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୧୯</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ବିଜୟ କୁମାର ମହାନ୍ତି</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୧୯
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543219" class="text-decoration-none text-dark">+91 98765-43219</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 20 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-20.jpg" alt="ୱାର୍ଡ ୨୦ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୨୦</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ସୁଲୋଚନା ପଟ୍ଟନାୟକ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୨୦
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543220" class="text-decoration-none text-dark">+91 98765-43220</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 21 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-21.jpg" alt="ୱାର୍ଡ ୨୧ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୨୧</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ରାଜେନ୍ଦ୍ର ପ୍ରସାଦ ସାହୁ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୨୧
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543221" class="text-decoration-none text-dark">+91 98765-43221</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 22 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-22.jpg" alt="ୱାର୍ଡ ୨୨ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୨୨</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ପ୍ରତିଭା ରାଉତ</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୨୨
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543222" class="text-decoration-none text-dark">+91 98765-43222</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ward 23 -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ward-member-card h-100 bg-white rounded-4 p-4 shadow-sm">
+                <div class="d-flex align-items-center">
+                  <div class="ward-member-image">
+                    <img src="images/ward-23.jpg" alt="ୱାର୍ଡ ୨୩ ସଦସ୍ୟ" class="rounded-circle">
+                    <div class="ward-badge">୨୩</div>
+                  </div>
+                  <div class="ward-member-info ms-3">
+                    <h3 class="h5 mb-1">ଅରୁଣ କୁମାର ମହାପାତ୍ର</h3>
+                    <p class="text-success mb-2">
+                      <i class="fas fa-map-marker-alt me-2"></i>
+                      ୱାର୍ଡ ନଂ - ୨୩
+                    </p>
+                    <div class="ward-contact">
+                      <p class="mb-1">
+                        <i class="fas fa-phone-alt me-2 text-success"></i>
+                        <a href="tel:+919876543223" class="text-decoration-none text-dark">+91 98765-43223</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Overview -->
+  <section class="container mt-4">
+    <h2>ଗାଁ ଉପରେ ସଂକ୍ଷିପ୍ତ ଦୃଷ୍ଟି</h2>
+    <p>ଆଗ୍ରାହାଟ ଏକ ସୁନ୍ଦର ଓ ପ୍ରାଚୀନ ଗ୍ରାମ, ଯେଉଁଠାରେ ଏକତା, ସଂସ୍କୃତି ଓ ପ୍ରକୃତିର ସମ୍ମିଳନ ଅଛି। ଏଠାରେ ଅନେକ ଧାର୍ମିକ ସ୍ଥାନ, ପାଠଶାଳା ଓ ପ୍ରାକୃତିକ ସୌନ୍ଦର୍ଯ୍ୟ ଅଛି।</p>
+  </section>
+
+  <!-- Footer -->
+<footer class="bg-dark text-white pt-5 pb-4">
+  <div class="container text-center text-md-left">
+    <div class="row text-center text-md-left">
+
+      <!-- Column 1: About -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">About Us</h5>
+        <p>
+          We are dedicated to serving the community of Agrahat. Explore our village, history, culture, and future plans.
+        </p>
+      </div>
+
+      <!-- Column 2: Links -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+        <p><a href="index.html" class="text-white" style="text-decoration: none;">Home</a></p>
+        <p><a href="about.html" class="text-white" style="text-decoration: none;">About</a></p>
+        <p><a href="contact.html" class="text-white" style="text-decoration: none;">Contact</a></p>
+        <p><a href="feedback.html" class="text-white" style="text-decoration: none;">Feedback</a></p>
+      </div>
+
+      <!-- Column 3: Contact -->
+      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+        <p><i class="fas fa-home mr-3"></i> Agrahat, Odisha, India</p>
+        <p><i class="fas fa-envelope mr-3"></i> info@agrahat.in</p>
+        <p><i class="fas fa-phone mr-3"></i> +91 9876543210</p>
+      </div>
+
+      <!-- Column 4: Social Media -->
+      <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+        <a href="#" class="text-white me-4"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-white me-4"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-white me-4"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-white me-4"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <hr class="mb-4">
+
+    <div class="row align-items-center">
+      <div class="col-md-7 col-lg-8">
+        <p>© 2025 Agrahat Village Website | Designed by Pranaba Rout</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Notice Section JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const noticeSection = document.querySelector('.top-notice-section');
+      const closeButton = document.querySelector('.notice-close');
+
+      if (closeButton && noticeSection) {
+        closeButton.addEventListener('click', function() {
+          noticeSection.style.animation = 'slideUp 0.5s ease-out forwards';
+          
+          setTimeout(() => {
+            noticeSection.style.display = 'none';
+          }, 500);
+        });
+      }
+    });
+  </script>
+
+  <!-- Map Controls JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const mapFrame = document.getElementById('mapFrame');
+      const baseUrl = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18426.17431979557!2d85.89668521332092!3d20.554374737429836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a191368fba62e39%3A0x1eb813f55940fa34!2sAgrahat%2C%20Odisha';
+      
+      // Map view types configuration
+      const viewTypes = {
+        satelliteView: {
+          mode: '!5e1',
+          url: baseUrl + '!5e1!3m2!1sen!2sin!4v1749047116891!5m2!1sen!2sin'
+        },
+        terrainView: {
+          mode: '!5e4',
+          url: baseUrl + '!5e4!3m2!1sen!2sin!4v1749047116891!5m2!1sen!2sin'
+        },
+        roadView: {
+          mode: '!5e0',
+          url: baseUrl + '!5e0!3m2!1sen!2sin!4v1749047116891!5m2!1sen!2sin'
+        }
+      };
+
+      // Handle view type changes
+      Object.keys(viewTypes).forEach(viewId => {
+        const button = document.getElementById(viewId);
+        if (button) {
+          button.addEventListener('click', function() {
+            // Update active state
+            document.querySelectorAll('[id$="View"]').forEach(btn => {
+              btn.classList.remove('active');
+              btn.classList.remove('btn-success');
+              btn.classList.add('btn-outline-success');
+            });
+            this.classList.add('active');
+            this.classList.remove('btn-outline-success');
+            this.classList.add('btn-success');
+
+            // Show loading overlay
+            const loadingOverlay = document.querySelector('.map-loading-overlay');
+            if (loadingOverlay) {
+              loadingOverlay.style.display = 'flex';
+            }
+
+            // Update map URL
+            mapFrame.src = viewTypes[viewId].url;
+          });
+        }
+      });
+
+      // Handle zoom controls
+      let zoomLevel = 15;
+      const maxZoom = 20;
+      const minZoom = 10;
+
+      document.getElementById('zoomIn')?.addEventListener('click', function() {
+        if (zoomLevel < maxZoom) {
+          zoomLevel++;
+          updateMapWithZoom();
+        }
+      });
+
+      document.getElementById('zoomOut')?.addEventListener('click', function() {
+        if (zoomLevel > minZoom) {
+          zoomLevel--;
+          updateMapWithZoom();
+        }
+      });
+
+      function updateMapWithZoom() {
+        const currentViewMode = Object.values(viewTypes).find(type => 
+          mapFrame.src.includes(type.mode)
+        )?.mode || viewTypes.satelliteView.mode;
+
+        const newUrl = `${baseUrl}!3d${zoomLevel}${currentViewMode}!3m2!1sen!2sin!4v1749047116891!5m2!1sen!2sin`;
+        
+        // Show loading overlay
+        const loadingOverlay = document.querySelector('.map-loading-overlay');
+        if (loadingOverlay) {
+          loadingOverlay.style.display = 'flex';
+        }
+
+        mapFrame.src = newUrl;
+      }
+
+      // Handle map load event
+      mapFrame.addEventListener('load', function() {
+        const loadingOverlay = document.querySelector('.map-loading-overlay');
+        if (loadingOverlay) {
+          loadingOverlay.style.display = 'none';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

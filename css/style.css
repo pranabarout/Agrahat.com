@@ -1,0 +1,1075 @@
+/* Base styles */
+body {
+    font-family: "Noto Sans Oriya", sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+    line-height: 1.6;
+  }
+  
+  /* Headings */
+  h1, h2, h3, h4, h5 {
+    font-weight: bold;
+    color: #2d572c;
+  }
+
+/* Welcome Section */
+.welcome-section {
+    background: linear-gradient(135deg, rgba(45, 87, 44, 0.05) 0%, rgba(45, 87, 44, 0.1) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(45, 87, 44, 0.05) 0%, transparent 50%);
+    animation: rotateBackground 30s linear infinite;
+}
+
+@keyframes rotateBackground {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.welcome-title {
+    color: #2d572c;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    animation: welcomeFadeIn 1s ease-out forwards;
+}
+
+.welcome-subtitle {
+    color: #4a4a4a;
+    font-size: 1.4rem;
+    position: relative;
+    animation: welcomeFadeIn 1s ease-out 0.3s forwards;
+    opacity: 0;
+}
+
+@keyframes welcomeFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .welcome-title {
+        font-size: 2.5rem;
+    }
+    
+    .welcome-subtitle {
+        font-size: 1.2rem;
+    }
+}
+
+/* Slideshow Section */
+.slideshow-section {
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.carousel {
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.carousel-item {
+    height: 500px;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    max-width: 600px;
+    margin: 0 auto;
+    bottom: 2rem;
+}
+
+.carousel-caption h2 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-caption p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.2rem;
+    margin-bottom: 0;
+}
+
+.carousel-indicators {
+    margin-bottom: 1rem;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 2px solid rgba(255, 255, 255, 0.8) !important;
+    transition: all 0.3s ease;
+}
+
+.carousel-indicators button.active {
+    background-color: white;
+    transform: scale(1.2);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.carousel:hover .carousel-control-prev,
+.carousel:hover .carousel-control-next {
+    opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    padding: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .carousel-item {
+        height: 300px;
+    }
+
+    .carousel-caption {
+        padding: 1rem;
+        bottom: 1rem;
+    }
+
+    .carousel-caption h2 {
+        font-size: 1.8rem;
+    }
+
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+
+    .carousel-indicators button {
+        width: 8px;
+        height: 8px;
+    }
+}
+
+@keyframes slideFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(1.1);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.carousel-item.active {
+    animation: slideFadeIn 0.8s ease-out forwards;
+}
+  
+  /* Navbar */
+  .navbar {
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(26, 71, 42, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    animation: navFadeIn 0.5s ease-out;
+}
+
+@keyframes navFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: 700;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand:hover {
+    transform: translateY(-2px);
+    text-shadow: 2px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand i {
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover i {
+    transform: rotate(-15deg);
+}
+
+.nav-link {
+    font-weight: 500;
+    padding: 0.5rem 1.2rem !important;
+    margin: 0 0.3rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.nav-link i {
+    transition: transform 0.3s ease;
+    font-size: 0.9em;
+}
+
+.nav-link:hover i {
+    transform: scale(1.2);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: white;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 70%;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.navbar-toggler {
+    border: none;
+    padding: 0.5rem;
+    transition: transform 0.3s ease;
+}
+
+.navbar-toggler:hover {
+    transform: rotate(5deg);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding: 1rem 0;
+        background: rgba(26, 71, 42, 0.98);
+        border-radius: 0 0 15px 15px;
+        margin-top: 0.5rem;
+    }
+    
+    .nav-link {
+        padding: 0.8rem 1.2rem !important;
+        margin: 0.2rem 0.8rem;
+        border-radius: 8px;
+    }
+
+    .nav-link::after {
+        display: none;
+    }
+
+    .nav-link i {
+        width: 24px;
+        text-align: center;
+    }
+}
+
+/* Add smooth animation for mobile menu */
+.navbar-collapse {
+    transition: all 0.3s ease;
+}
+
+/* Active link styling */
+.nav-link.active {
+    background-color: rgba(255, 255, 255, 0.15);
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+}
+
+.nav-link.active::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color: white;
+    border-radius: 0 2px 2px 0;
+}
+
+.nav-link.active i {
+    transform: scale(1.1);
+  }
+  
+  /* Section spacing */
+  section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  
+  /* Cards (Gallery, Places) */
+  .card {
+    border: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #1c1c1c;
+    color: white;
+    padding: 15px 0;
+    font-size: 14px;
+  }
+  
+  /* Buttons */
+  .btn-success {
+    background-color: #2d572c;
+    border-color: #2d572c;
+  }
+  .btn-success:hover {
+    background-color: #1f3f1e;
+    border-color: #1f3f1e;
+  }
+  
+  /* Form */
+  form input, form textarea {
+    border-radius: 5px;
+  }
+  
+  /* Responsive image fix */
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+/* Places Cards Styles */
+.hover-card {
+    transition: all 0.3s ease;
+    border: none;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card i {
+    transition: transform 0.3s ease;
+}
+
+.hover-card:hover i {
+    transform: scale(1.1);
+}
+
+.badge {
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+}
+
+.btn-outline-success {
+    border-width: 2px;
+    padding: 0.4rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(25, 135, 84, 0.2);
+}
+
+/* Add animation for cards */
+.col-md-6 {
+    opacity: 0;
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Add animation delay for each card */
+.col-md-6:nth-child(1) { animation-delay: 0.1s; }
+.col-md-6:nth-child(2) { animation-delay: 0.2s; }
+.col-md-6:nth-child(3) { animation-delay: 0.3s; }
+.col-md-6:nth-child(4) { animation-delay: 0.4s; }
+.col-md-6:nth-child(5) { animation-delay: 0.5s; }
+.col-md-6:nth-child(6) { animation-delay: 0.6s; }
+
+/* 3D Map Styles */
+.map-container {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    margin-bottom: 2rem;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.village-map {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    animation: mapFadeIn 1s ease-out;
+}
+
+@keyframes mapFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(1.1);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.map-overlay {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1.5rem 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    max-width: 400px;
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.map-overlay h2 {
+    color: #1a472a;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.map-overlay p {
+    color: #666;
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
+
+.custom-marker {
+    width: 35px;
+    height: 35px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.custom-marker i {
+    color: #1a472a;
+    font-size: 1.2rem;
+}
+
+.custom-marker:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.mapboxgl-popup {
+    max-width: 200px;
+}
+
+.mapboxgl-popup-content {
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.mapboxgl-popup-content h3 {
+    color: #1a472a;
+    font-size: 1rem;
+    margin: 0;
+    text-align: center;
+}
+
+/* Map Controls */
+.map-controls .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.map-controls .btn i {
+    margin-right: 0.5rem;
+}
+
+.map-controls .btn-outline-success:hover {
+    background-color: rgba(25, 135, 84, 0.1);
+    color: #198754;
+    border-color: #198754;
+}
+
+.map-controls .btn-outline-success.active {
+    background-color: #198754;
+    color: white;
+}
+
+.map-controls .btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.map-controls .btn-success:hover {
+    background-color: #157347;
+    border-color: #157347;
+}
+
+.map-wrapper {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.map-wrapper:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Responsive styles for map controls */
+@media (max-width: 768px) {
+    .map-controls .btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+    }
+    
+    .map-controls .btn i {
+        margin-right: 0.3rem;
+    }
+    
+    .map-controls .d-flex {
+        justify-content: center;
+    }
+}
+
+/* Map Section Styles */
+.map-section {
+    padding: 3rem 0;
+    background: linear-gradient(to bottom, #f8f9fa 0%, #ffffff 100%);
+}
+
+.map-wrapper {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    animation: mapFloat 0.6s ease-out;
+}
+
+@keyframes mapFloat {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.map-wrapper iframe {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+.map-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(to right, #1a472a, #2d5a3f);
+    z-index: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .map-section {
+        padding: 2rem 0;
+    }
+    
+    .map-wrapper {
+        border-radius: 10px;
+    }
+    
+    .map-wrapper iframe {
+        height: 350px;
+    }
+}
+
+/* Notice Section styles */
+.notice-section {
+    background-color: #f8f9fa;
+    margin-top: -1rem;
+    margin-bottom: 1rem;
+}
+
+.notice-wrapper {
+    border: 2px solid rgba(40, 167, 69, 0.1);
+    transition: all 0.3s ease;
+    animation: noticeFadeIn 0.5s ease-out;
+}
+
+@keyframes noticeFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.notice-wrapper:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+.notice-icon {
+    background-color: rgba(40, 167, 69, 0.1);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.notice-wrapper:hover .notice-icon {
+    transform: scale(1.1) rotate(15deg);
+}
+
+.notice-title {
+    color: #2d572c;
+}
+
+.notice-content marquee {
+    font-size: 1.1rem;
+    padding: 0.5rem 0;
+}
+
+.notice-content marquee:hover {
+    color: #2d572c !important;
+}
+
+@media (max-width: 768px) {
+    .notice-section {
+        margin-top: 0;
+    }
+    
+    .notice-icon {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .notice-content marquee {
+        font-size: 1rem;
+    }
+}
+
+/* Village Leaders Section */
+.leaders-section {
+    background-color: #f8f9fa;
+}
+
+.leader-card {
+    border: 2px solid rgba(40, 167, 69, 0.1);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.leader-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.leader-image {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin-right: 1.5rem;
+}
+
+.leader-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 3px solid rgba(40, 167, 69, 0.2);
+    padding: 3px;
+    transition: all 0.3s ease;
+}
+
+.leader-card:hover .leader-image img {
+    transform: scale(1.05);
+    border-color: rgba(40, 167, 69, 0.4);
+}
+
+.leader-badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: #2d572c;
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+    transition: all 0.3s ease;
+}
+
+.leader-card:hover .leader-badge {
+    transform: rotate(360deg);
+}
+
+.leader-info h3 {
+    font-size: 1.4rem;
+    color: #2d572c;
+}
+
+.leader-contact a {
+    transition: all 0.3s ease;
+}
+
+.leader-contact a:hover {
+    color: #2d572c !important;
+}
+
+.leader-stats .badge {
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem;
+}
+
+@media (max-width: 768px) {
+    .leader-image {
+        width: 100px;
+        height: 100px;
+        margin-right: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .leader-badge {
+        width: 28px;
+        height: 28px;
+        font-size: 0.9rem;
+    }
+
+    .leader-info h3 {
+        font-size: 1.2rem;
+    }
+
+    .leader-contact {
+        font-size: 0.9rem;
+    }
+
+    .leader-stats .badge {
+        font-size: 0.8rem;
+        padding: 0.4rem 0.8rem;
+    }
+}
+
+@keyframes leaderCardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.leader-card {
+    animation: leaderCardFadeIn 0.5s ease-out forwards;
+}
+
+.col-md-6:nth-child(1) .leader-card {
+    animation-delay: 0.1s;
+}
+
+.col-md-6:nth-child(2) .leader-card {
+    animation-delay: 0.3s;
+}
+
+/* Ward Members Section */
+.ward-tabs .nav-link {
+    color: #198754;
+    border: 1px solid #198754;
+    margin: 0 0.5rem;
+    border-radius: 2rem;
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.ward-tabs .nav-link:hover {
+    background-color: rgba(25, 135, 84, 0.1);
+}
+
+.ward-tabs .nav-link.active {
+    background-color: #198754;
+    color: white;
+}
+
+.ward-member-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.ward-member-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.ward-member-image {
+    position: relative;
+    width: 80px;
+    height: 80px;
+}
+
+.ward-member-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 2px solid #198754;
+}
+
+.ward-badge {
+    position: absolute;
+    bottom: -5px;
+    right: -5px;
+    background-color: #198754;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    border: 2px solid white;
+}
+
+.ward-member-info {
+    flex: 1;
+}
+
+.ward-contact a:hover {
+    color: #198754 !important;
+}
+
+/* Add responsive styles */
+@media (max-width: 768px) {
+    .ward-tabs .nav-link {
+        margin: 0.25rem;
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .ward-member-image {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+/* Top Notice Section */
+.top-notice-section {
+    border-bottom: 1px solid rgba(25, 135, 84, 0.1);
+}
+
+.notice-icon-large {
+    animation: bell-ring 2s infinite;
+    transform-origin: top;
+}
+
+@keyframes bell-ring {
+    0%, 100% {
+        transform: rotate(0);
+    }
+    5%, 15% {
+        transform: rotate(15deg);
+    }
+    10%, 20% {
+        transform: rotate(-15deg);
+    }
+    25% {
+        transform: rotate(0);
+    }
+}
+
+.notice-slider {
+    overflow: hidden;
+}
+
+.notice-track {
+    display: flex;
+    align-items: center;
+}
+
+.notice-item {
+    white-space: nowrap;
+    padding: 0.25rem 0;
+}
+
+.notice-text {
+    flex: 1;
+    font-size: 0.95rem;
+}
+
+.notice-text marquee {
+    color: #198754;
+}
+
+.notice-text span {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.notice-close {
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+
+.notice-close:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.badge {
+    font-size: 0.8rem;
+    padding: 0.5rem 0.8rem;
+}
+
+/* Add animation for the notice section */
+.top-notice-section {
+    animation: slideDown 0.5s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive styles for notice section */
+@media (max-width: 768px) {
+    .notice-text {
+        font-size: 0.85rem;
+    }
+    
+    .badge {
+        font-size: 0.75rem;
+        padding: 0.4rem 0.6rem;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+}
+  

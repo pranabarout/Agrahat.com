@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="or">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ଗ୍ୟାଲେରୀ - ଆଗ୍ରହତ</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Modern Gallery Header */
+        .gallery-header {
+            background: linear-gradient(135deg, rgba(40, 167, 69, 0.1) 0%, rgba(40, 167, 69, 0.05) 100%);
+            padding: 3rem 0;
+            margin-bottom: 2rem;
+            border-radius: 0 0 2rem 2rem;
+        }
+
+        .gallery-title {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #2d572c;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+        }
+
+        .gallery-subtitle {
+            font-size: 1.2rem;
+            color: #6c757d;
+            margin-bottom: 2rem;
+        }
+
+        /* Filter Buttons */
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .filter-btn {
+            padding: 0.75rem 1.5rem;
+            border: 2px solid #28a745;
+            background: transparent;
+            color: #28a745;
+            border-radius: 2rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background: #28a745;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+        }
+
+        .filter-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .filter-btn:hover::before {
+            left: 100%;
+        }
+
+        /* Search Bar */
+        .search-container {
+            max-width: 500px;
+            margin: 0 auto 2rem;
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 1rem 1rem 1rem 3rem;
+            border: 2px solid #e9ecef;
+            border-radius: 2rem;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #28a745;
+            box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.1);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #6c757d;
+            font-size: 1.2rem;
+        }
+
+        /* Modern Gallery Grid */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+
+        .gallery-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-image {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(40, 167, 69, 0.8), rgba(40, 167, 69, 0.6));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .overlay-btn {
+            background: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #28a745;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .overlay-btn:hover {
+            transform: scale(1.1);
+            background: #28a745;
+            color: white;
+        }
+
+        .gallery-description {
+            padding: 1.5rem;
+        }
+
+        .gallery-description h4 {
+            color: #2d572c;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .gallery-description p {
+            color: #6c757d;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .gallery-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+
+        .gallery-category {
+            background: rgba(40, 167, 69, 0.1);
+            color: #28a745;
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            font-weight: 500;
+        }
+
+        /* Lightbox Modal */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            backdrop-filter: blur(10px);
+        }
+
+        .lightbox-content {
+            position: relative;
+            margin: auto;
+            padding: 2rem;
+            width: 90%;
+            max-width: 1200px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .lightbox-image {
+            width: 100%;
+            height: auto;
+            border-radius: 1rem;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.5);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            background: rgba(0,0,0,0.5);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .lightbox-close:hover {
+            background: rgba(255,255,255,0.2);
+            transform: scale(1.1);
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            font-size: 2rem;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .lightbox-nav:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .lightbox-prev {
+            left: 2rem;
+        }
+
+        .lightbox-next {
+            right: 2rem;
+        }
+
+        .lightbox-info {
+            background: rgba(255,255,255,0.95);
+            padding: 1.5rem;
+            border-radius: 1rem;
+            margin-top: 1rem;
+        }
+
+        .lightbox-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #2d572c;
+            margin-bottom: 0.5rem;
+        }
+
+        .lightbox-description {
+            color: #6c757d;
+            line-height: 1.6;
+        }
+
+        /* Slideshow Controls */
+        .slideshow-controls {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .slideshow-btn {
+            padding: 0.75rem 1.5rem;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .slideshow-btn:hover {
+            background: #218838;
+            transform: translateY(-2px);
+        }
+
+        .slideshow-btn.active {
+            background: #dc3545;
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #28a745;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            
+            .gallery-title {
+                font-size: 2rem;
+            }
+            
+            .filter-buttons {
+                gap: 0.5rem;
+            }
+            
+            .filter-btn {
+                padding: 0.5rem 1rem;
+                font-size: 0.9rem;
+            }
+            
+            .lightbox-content {
+                width: 95%;
+                padding: 1rem;
+            }
+            
+            .lightbox-nav {
+                width: 40px;
+                height: 40px;
+                font-size: 1.5rem;
+            }
+            
+            .lightbox-prev {
+                left: 1rem;
+            }
+            
+            .lightbox-next {
+                right: 1rem;
+            }
+        }
+
+        /* Fade in animation */
+        .gallery-item {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .gallery-item:nth-child(1) { animation-delay: 0.1s; }
+        .gallery-item:nth-child(2) { animation-delay: 0.2s; }
+        .gallery-item:nth-child(3) { animation-delay: 0.3s; }
+        .gallery-item:nth-child(4) { animation-delay: 0.4s; }
+        .gallery-item:nth-child(5) { animation-delay: 0.5s; }
+        .gallery-item:nth-child(6) { animation-delay: 0.6s; }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="fas fa-leaf me-2"></i>
+                <span>ଆଗ୍ରାହାଟ</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home me-2"></i>ଘର
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-info-circle me-2"></i>ଗାଁ ବିଷୟରେ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="places.html">
+                            <i class="fas fa-map-marker-alt me-2"></i>ସ୍ଥାନଗୁଡିକ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="gallery.html">
+                            <i class="fas fa-images me-2"></i>ଗ୍ୟାଲେରୀ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope me-2"></i>ସମ୍ପର୍କ
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Modern Gallery Header -->
+    <div class="gallery-header">
+        <div class="container text-center">
+            <h1 class="gallery-title">
+                <i class="fas fa-images me-3"></i>ଗ୍ରାମ ଗ୍ୟାଲେରୀ
+            </h1>
+            <p class="gallery-subtitle">ଆମ ଗ୍ରାମର ସୁନ୍ଦର ମୁହୂର୍ତ୍ତଗୁଡିକୁ ଅନୁଭବ କରନ୍ତୁ | Experience the beautiful moments of our village</p>
+        </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <section class="container">
+        <!-- Search Bar -->
+        <div class="search-container">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" class="search-input" id="searchInput" placeholder="ଖୋଜନ୍ତୁ... | Search images...">
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-th-large me-2"></i>ସମସ୍ତ | All
+            </button>
+            <button class="filter-btn" data-filter="temple">
+                <i class="fas fa-temple me-2"></i>ମନ୍ଦିର | Temples
+            </button>
+            <button class="filter-btn" data-filter="education">
+                <i class="fas fa-graduation-cap me-2"></i>ଶିକ୍ଷା | Education
+            </button>
+            <button class="filter-btn" data-filter="nature">
+                <i class="fas fa-tree me-2"></i>ପ୍ରକୃତି | Nature
+            </button>
+            <button class="filter-btn" data-filter="infrastructure">
+                <i class="fas fa-road me-2"></i>ଅବସ୍ଥାପନା | Infrastructure
+            </button>
+            <button class="filter-btn" data-filter="community">
+                <i class="fas fa-users me-2"></i>ସମ୍ପ୍ରଦାୟ | Community
+            </button>
+        </div>
+
+        <!-- Slideshow Controls -->
+        <div class="slideshow-controls">
+            <button class="slideshow-btn" id="startSlideshow">
+                <i class="fas fa-play me-2"></i>ସ୍ଲାଇଡସୋ | Start Slideshow
+            </button>
+            <button class="slideshow-btn" id="stopSlideshow" style="display: none;">
+                <i class="fas fa-stop me-2"></i>ବନ୍ଦ କରନ୍ତୁ | Stop Slideshow
+            </button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Gallery Item 1 -->
+            <div class="gallery-item" data-category="temple" data-title="ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର" data-description="ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର ଗ୍ରାମର ଏକ ପ୍ରମୁଖ ଧାର୍ମିକ ସ୍ଥଳ। ଏହାର ରାଜସିଂହାସନ ଏବଂ ସାମ୍ବାର ରୂପରେ ଏହା ଅତ୍ୟନ୍ତ ପ୍ରସିଦ୍ଧ।">
+                <img src="images/temple.jpg" class="gallery-image" alt="ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର" loading="lazy">
+                <div class="gallery-overlay">
+                    <button class="overlay-btn" onclick="openLightbox(0)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                    <button class="overlay-btn" onclick="downloadImage('images/temple.jpg', 'temple.jpg')">
+                        <i class="fas fa-download"></i>
+                    </button>
+                </div>
+                <div class="gallery-description">
+                    <h4>ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର</h4>
+                    <p>ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର ଗ୍ରାମର ଏକ ପ୍ରମୁଖ ଧାର୍ମିକ ସ୍ଥଳ। ଏହାର ରାଜସିଂହାସନ ଏବଂ ସାମ୍ବାର ରୂପରେ ଏହା ଅତ୍ୟନ୍ତ ପ୍ରସିଦ୍ଧ।</p>
+                    <div class="gallery-meta">
+                        <span class="gallery-category">ମନ୍ଦିର | Temple</span>
+                        <span><i class="fas fa-calendar-alt me-1"></i>2024</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 2 -->
+            <div class="gallery-item" data-category="education" data-title="ଗ୍ରାମ ପାଠଶାଳା" data-description="ଗ୍ରାମ ପାଠଶାଳା ଶିକ୍ଷାର ଏକ ମୁଖ୍ୟ ସ୍ଥଳ। ଏଠାରେ ଛାତ୍ରମାନେ ତାଙ୍କର ଭବିଷ୍ୟତ ପାଇଁ ଶିକ୍ଷା ଗ୍ରହଣ କରନ୍ତି।">
+                <img src="images/school.jpg" class="gallery-image" alt="ଗ୍ରାମ ପାଠଶାଳା" loading="lazy">
+                <div class="gallery-overlay">
+                    <button class="overlay-btn" onclick="openLightbox(1)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                    <button class="overlay-btn" onclick="downloadImage('images/school.jpg', 'school.jpg')">
+                        <i class="fas fa-download"></i>
+                    </button>
+                </div>
+                <div class="gallery-description">
+                    <h4>ଗ୍ରାମ ପାଠଶାଳା</h4>
+                    <p>ଗ୍ରାମ ପାଠଶାଳା ଶିକ୍ଷାର ଏକ ମୁଖ୍ୟ ସ୍ଥଳ। ଏଠାରେ ଛାତ୍ରମାନେ ତାଙ୍କର ଭବିଷ୍ୟତ ପାଇଁ ଶିକ୍ଷା ଗ୍ରହଣ କରନ୍ତି।</p>
+                    <div class="gallery-meta">
+                        <span class="gallery-category">ଶିକ୍ଷା | Education</span>
+                        <span><i class="fas fa-calendar-alt me-1"></i>2024</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 3 -->
+            <div class="gallery-item" data-category="infrastructure" data-title="ଗ୍ରାମ ରାସ୍ତା" data-description="ଗ୍ରାମ ରାସ୍ତା ଅନେକ ସ୍ଥାନକୁ ଯୋଡିଥାଏ। ଏହା ଗ୍ରାମର ରୂପରେ ଏକ ମାର୍ଗ ଅଟୁଟ ରହିଛି।">
+                <img src="images/village-road.jpg" class="gallery-image" alt="ଗ୍ରାମ ରାସ୍ତା" loading="lazy">
+                <div class="gallery-overlay">
+                    <button class="overlay-btn" onclick="openLightbox(2)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                    <button class="overlay-btn" onclick="downloadImage('images/village-road.jpg', 'village-road.jpg')">
+                        <i class="fas fa-download"></i>
+                    </button>
+                </div>
+                <div class="gallery-description">
+                    <h4>ଗ୍ରାମ ରାସ୍ତା</h4>
+                    <p>ଗ୍ରାମ ରାସ୍ତା ଅନେକ ସ୍ଥାନକୁ ଯୋଡିଥାଏ। ଏହା ଗ୍ରାମର ରୂପରେ ଏକ ମାର୍ଗ ଅଟୁଟ ରହିଛି।</p>
+                    <div class="gallery-meta">
+                        <span class="gallery-category">ଅବସ୍ଥାପନା | Infrastructure</span>
+                        <span><i class="fas fa-calendar-alt me-1"></i>2024</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 4 -->
+            <div class="gallery-item" data-category="nature" data-title="ଗ୍ରାମ ପାର୍କ" data-description="ଗ୍ରାମ ପାର୍କ ଅନେକ ପ୍ରକୃତି ପ୍ରେମୀଙ୍କର ଆକର୍ଷଣ। ଏଠାରେ ପରିବାର ଏବଂ ମିତ୍ରମାନେ ସମୟ ବିତାଇ ପାରନ୍ତି।">
+                <img src="images/park.jpg" class="gallery-image" alt="ଗ୍ରାମ ପାର୍କ" loading="lazy">
+                <div class="gallery-overlay">
+                    <button class="overlay-btn" onclick="openLightbox(3)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                    <button class="overlay-btn" onclick="downloadImage('images/park.jpg', 'park.jpg')">
+                        <i class="fas fa-download"></i>
+                    </button>
+                </div>
+                <div class="gallery-description">
+                    <h4>ଗ୍ରାମ ପାର୍କ</h4>
+                    <p>ଗ୍ରାମ ପାର୍କ ଅନେକ ପ୍ରକୃତି ପ୍ରେମୀଙ୍କର ଆକର୍ଷଣ। ଏଠାରେ ପରିବାର ଏବଂ ମିତ୍ରମାନେ ସମୟ ବିତାଇ ପାରନ୍ତି।</p>
+                    <div class="gallery-meta">
+                        <span class="gallery-category">ପ୍ରକୃତି | Nature</span>
+                        <span><i class="fas fa-calendar-alt me-1"></i>2024</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 5 -->
+            <div class="gallery-item" data-category="nature" data-title="ଗ୍ରାମ ହ୍ରଦ" data-description="ଗ୍ରାମ ହ୍ରଦ ସାମ୍ବାର ଓ ପ୍ରକୃତିର ସାମ୍ବାର ସ୍ଥଳ। ଏଠାରେ ବିଶ୍ରାମ କରିବା ପାଇଁ ଶାନ୍ତି ମିଳେ।">
+                <img src="images/lake.jpg" class="gallery-image" alt="ଗ୍ରାମ ହ୍ରଦ" loading="lazy">
+                <div class="gallery-overlay">
+                    <button class="overlay-btn" onclick="openLightbox(4)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                    <button class="overlay-btn" onclick="downloadImage('images/lake.jpg', 'lake.jpg')">
+                        <i class="fas fa-download"></i>
+                    </button>
+                </div>
+                <div class="gallery-description">
+                    <h4>ଗ୍ରାମ ହ୍ରଦ</h4>
+                    <p>ଗ୍ରାମ ହ୍ରଦ ସାମ୍ବାର ଓ ପ୍ରକୃତିର ସାମ୍ବାର ସ୍ଥଳ। ଏଠାରେ ବିଶ୍ରାମ କରିବା ପାଇଁ ଶାନ୍ତି ମିଳେ।</p>
+                    <div class="gallery-meta">
+                        <span class="gallery-category">ପ୍ରକୃତି | Nature</span>
+                        <span><i class="fas fa-calendar-alt me-1"></i>2024</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 6 -->
+            <div class="gallery-item" data-category="community" data-title="ଗ୍ରାମ ବଜାର" data-description="ଗ୍ରାମ ବଜାର ଦଲାଲମାନେ ସମ୍ବଲିତ ହୁଏ। ଏଠାରେ ଗ୍ରାମୀଣ ସାମଗ୍ରୀ ମିଳେ।">
+                <img src="images/market.jpg" class="gallery-image" alt="ଗ୍ରାମ ବଜାର" loading="lazy">
+                <div class="gallery-overlay">
+                    <button class="overlay-btn" onclick="openLightbox(5)">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                    <button class="overlay-btn" onclick="downloadImage('images/market.jpg', 'market.jpg')">
+                        <i class="fas fa-download"></i>
+                    </button>
+                </div>
+                <div class="gallery-description">
+                    <h4>ଗ୍ରାମ ବଜାର</h4>
+                    <p>ଗ୍ରାମ ବଜାର ଦଲାଲମାନେ ସମ୍ବଲିତ ହୁଏ। ଏଠାରେ ଗ୍ରାମୀଣ ସାମଗ୍ରୀ ମିଳେ।</p>
+                    <div class="gallery-meta">
+                        <span class="gallery-category">ସମ୍ପ୍ରଦାୟ | Community</span>
+                        <span><i class="fas fa-calendar-alt me-1"></i>2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+            <button class="lightbox-nav lightbox-prev" onclick="previousImage()">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="lightbox-nav lightbox-next" onclick="nextImage()">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <img id="lightboxImage" class="lightbox-image" src="" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle" class="lightbox-title"></h3>
+                <p id="lightboxDescription" class="lightbox-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center p-3">
+        &copy; 2025 ଆଗ୍ରହତ ଗ୍ରାମ। ସମସ୍ତ ଅଧିକାର ସଂରକ୍ଷିତ।
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Gallery functionality
+        let currentImageIndex = 0;
+        let slideshowInterval = null;
+        let galleryItems = [];
+        let filteredItems = [];
+
+        // Initialize gallery
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeGallery();
+            setupEventListeners();
+        });
+
+        function initializeGallery() {
+            galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+            filteredItems = [...galleryItems];
+        }
+
+        function setupEventListeners() {
+            // Filter buttons
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const filter = this.dataset.filter;
+                    filterGallery(filter);
+                    updateActiveFilter(this);
+                });
+            });
+
+            // Search functionality
+            document.getElementById('searchInput').addEventListener('input', function() {
+                searchGallery(this.value);
+            });
+
+            // Slideshow controls
+            document.getElementById('startSlideshow').addEventListener('click', startSlideshow);
+            document.getElementById('stopSlideshow').addEventListener('click', stopSlideshow);
+
+            // Keyboard navigation for lightbox
+            document.addEventListener('keydown', function(e) {
+                const lightbox = document.getElementById('lightbox');
+                if (lightbox.style.display === 'block') {
+                    switch(e.key) {
+                        case 'Escape':
+                            closeLightbox();
+                            break;
+                        case 'ArrowLeft':
+                            previousImage();
+                            break;
+                        case 'ArrowRight':
+                            nextImage();
+                            break;
+                    }
+                }
+            });
+
+            // Click outside lightbox to close
+            document.getElementById('lightbox').addEventListener('click', function(e) {
+                if (e.target === this) {
+                    closeLightbox();
+                }
+            });
+        }
+
+        function filterGallery(filter) {
+            const items = document.querySelectorAll('.gallery-item');
+            
+            items.forEach(item => {
+                if (filter === 'all' || item.dataset.category === filter) {
+                    item.style.display = 'block';
+                    item.style.animation = 'fadeInUp 0.6s ease-out forwards';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+
+            // Update filtered items array
+            filteredItems = Array.from(items).filter(item => 
+                filter === 'all' || item.dataset.category === filter
+            );
+        }
+
+        function updateActiveFilter(activeBtn) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            activeBtn.classList.add('active');
+        }
+
+        function searchGallery(query) {
+            const items = document.querySelectorAll('.gallery-item');
+            const searchTerm = query.toLowerCase();
+
+            items.forEach(item => {
+                const title = item.dataset.title.toLowerCase();
+                const description = item.dataset.description.toLowerCase();
+                const category = item.dataset.category.toLowerCase();
+
+                if (title.includes(searchTerm) || 
+                    description.includes(searchTerm) || 
+                    category.includes(searchTerm)) {
+                    item.style.display = 'block';
+                    item.style.animation = 'fadeInUp 0.6s ease-out forwards';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        function openLightbox(index) {
+            currentImageIndex = index;
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightboxImage');
+            const lightboxTitle = document.getElementById('lightboxTitle');
+            const lightboxDescription = document.getElementById('lightboxDescription');
+
+            const item = filteredItems[index];
+            const img = item.querySelector('.gallery-image');
+            const title = item.dataset.title;
+            const description = item.dataset.description;
+
+            lightboxImage.src = img.src;
+            lightboxImage.alt = img.alt;
+            lightboxTitle.textContent = title;
+            lightboxDescription.textContent = description;
+
+            lightbox.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+
+            // Add fade-in animation
+            lightbox.style.opacity = '0';
+            setTimeout(() => {
+                lightbox.style.opacity = '1';
+            }, 10);
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.style.opacity = '0';
+            setTimeout(() => {
+                lightbox.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }, 300);
+        }
+
+        function previousImage() {
+            currentImageIndex = (currentImageIndex - 1 + filteredItems.length) % filteredItems.length;
+            updateLightboxImage();
+        }
+
+        function nextImage() {
+            currentImageIndex = (currentImageIndex + 1) % filteredItems.length;
+            updateLightboxImage();
+        }
+
+        function updateLightboxImage() {
+            const item = filteredItems[currentImageIndex];
+            const img = item.querySelector('.gallery-image');
+            const title = item.dataset.title;
+            const description = item.dataset.description;
+
+            const lightboxImage = document.getElementById('lightboxImage');
+            const lightboxTitle = document.getElementById('lightboxTitle');
+            const lightboxDescription = document.getElementById('lightboxDescription');
+
+            // Add fade effect
+            lightboxImage.style.opacity = '0';
+            setTimeout(() => {
+                lightboxImage.src = img.src;
+                lightboxImage.alt = img.alt;
+                lightboxTitle.textContent = title;
+                lightboxDescription.textContent = description;
+                lightboxImage.style.opacity = '1';
+            }, 150);
+        }
+
+        function startSlideshow() {
+            if (filteredItems.length === 0) return;
+
+            const startBtn = document.getElementById('startSlideshow');
+            const stopBtn = document.getElementById('stopSlideshow');
+
+            startBtn.style.display = 'none';
+            stopBtn.style.display = 'inline-block';
+            stopBtn.classList.add('active');
+
+            slideshowInterval = setInterval(() => {
+                nextImage();
+            }, 3000); // Change image every 3 seconds
+        }
+
+        function stopSlideshow() {
+            const startBtn = document.getElementById('startSlideshow');
+            const stopBtn = document.getElementById('stopSlideshow');
+
+            startBtn.style.display = 'inline-block';
+            stopBtn.style.display = 'none';
+            stopBtn.classList.remove('active');
+
+            if (slideshowInterval) {
+                clearInterval(slideshowInterval);
+                slideshowInterval = null;
+            }
+        }
+
+        function downloadImage(imageSrc, filename) {
+            const link = document.createElement('a');
+            link.href = imageSrc;
+            link.download = filename;
+            link.target = '_blank';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        // Lazy loading for images
+        function setupLazyLoading() {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            
+            if ('IntersectionObserver' in window) {
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            img.src = img.dataset.src || img.src;
+                            img.classList.remove('lazy');
+                            imageObserver.unobserve(img);
+                        }
+                    });
+                });
+
+                images.forEach(img => imageObserver.observe(img));
+            }
+        }
+
+        // Initialize lazy loading
+        setupLazyLoading();
+
+        // Add smooth scrolling for better UX
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add loading animation for better UX
+        function showLoading() {
+            const loadingDiv = document.createElement('div');
+            loadingDiv.className = 'loading';
+            loadingDiv.innerHTML = '<div class="spinner"></div>';
+            document.getElementById('galleryGrid').appendChild(loadingDiv);
+        }
+
+        function hideLoading() {
+            const loadingDiv = document.querySelector('.loading');
+            if (loadingDiv) {
+                loadingDiv.remove();
+            }
+        }
+
+        // Performance optimization: Debounce search
+        function debounce(func, wait) {
+            let timeout;
+            return function executedFunction(...args) {
+                const later = () => {
+                    clearTimeout(timeout);
+                    func(...args);
+                };
+                clearTimeout(timeout);
+                timeout = setTimeout(later, wait);
+            };
+        }
+
+        // Apply debouncing to search
+        const debouncedSearch = debounce(searchGallery, 300);
+        document.getElementById('searchInput').addEventListener('input', function() {
+            debouncedSearch(this.value);
+        });
+
+        // Add touch/swipe support for mobile lightbox
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        document.getElementById('lightbox').addEventListener('touchstart', function(e) {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        document.getElementById('lightbox').addEventListener('touchend', function(e) {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            const swipeThreshold = 50;
+            const diff = touchStartX - touchEndX;
+
+            if (Math.abs(diff) > swipeThreshold) {
+                if (diff > 0) {
+                    nextImage(); // Swipe left - next image
+                } else {
+                    previousImage(); // Swipe right - previous image
+                }
+            }
+        }
+
+        // Add image zoom functionality
+        function addZoomFunctionality() {
+            const lightboxImage = document.getElementById('lightboxImage');
+            let isZoomed = false;
+
+            lightboxImage.addEventListener('click', function() {
+                if (!isZoomed) {
+                    this.style.transform = 'scale(1.5)';
+                    this.style.cursor = 'zoom-out';
+                    isZoomed = true;
+                } else {
+                    this.style.transform = 'scale(1)';
+                    this.style.cursor = 'zoom-in';
+                    isZoomed = false;
+                }
+            });
+
+            lightboxImage.style.cursor = 'zoom-in';
+            lightboxImage.style.transition = 'transform 0.3s ease';
+        }
+
+        // Initialize zoom functionality
+        addZoomFunctionality();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ସମ୍ପର୍କ -  ଆଗ୍ରାହାଟ</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- AOS Animation -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation (unchanged) -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <i class="fas fa-leaf me-2"></i>
+        <span>ଆଗ୍ରାହାଟ</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home me-2"></i>ଘର</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html"><i class="fas fa-info-circle me-2"></i>ଗାଁ ବିଷୟରେ</a></li>
+          <li class="nav-item"><a class="nav-link" href="places.html"><i class="fas fa-map-marker-alt me-2"></i>ସ୍ଥାନଗୁଡିକ</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html"><i class="fas fa-images me-2"></i>ଗ୍ୟାଲେରୀ</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html"><i class="fas fa-envelope me-2"></i>ସମ୍ପର୍କ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section class="container my-5">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <h2 class="fw-bold">ସମ୍ପର୍କ କରନ୍ତୁ</h2>
+      <p class="text-muted">ଯେକୋଣସି ପ୍ରଶ୍ନ କିମ୍ବା ପ୍ରତିକ୍ରିୟା ପାଇଁ ଆମେ ତୁମର ଅପେକ୍ଷା କରୁଛୁ</p>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="row text-center mb-5">
+      <div class="col-md-4 mb-3" data-aos="zoom-in">
+        <div class="bg-light p-4 shadow rounded">
+          <i class="bi bi-geo-alt fs-1 text-success"></i>
+          <h5 class="mt-3">ଠିକଣା</h5>
+          <p>ଆଗ୍ରହତ ଗ୍ରାମ, ଓଡିଶା, ଭାରତ</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="bg-light p-4 shadow rounded">
+          <i class="bi bi-telephone fs-1 text-success"></i>
+          <h5 class="mt-3">ଫୋନ</h5>
+          <p>+91 98765 43210</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="bg-light p-4 shadow rounded">
+          <i class="bi bi-envelope fs-1 text-success"></i>
+          <h5 class="mt-3">ଇମେଲ</h5>
+          <p>agrahat@example.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="row justify-content-center">
+      <div class="col-lg-8" data-aos="fade-up">
+        <div class="card shadow-lg border-0">
+          <div class="card-body p-4">
+            <form id="contactForm">
+              <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="name" placeholder="ନାମ" required>
+                <label for="name">ନାମ *</label>
+              </div>
+              <div class="form-floating mb-3">
+                <input type="email" class="form-control" id="email" placeholder="ଇମେଲ" required>
+                <label for="email">ଇମେଲ *</label>
+              </div>
+              <div class="form-floating mb-3">
+                <textarea class="form-control" id="message" placeholder="ବାର୍ତ୍ତା / ମତାମତ" style="height: 150px" required></textarea>
+                <label for="message">ବାର୍ତ୍ତା / ମତାମତ *</label>
+              </div>
+              <div class="text-center">
+                <button type="submit" class="btn btn-success px-5">ପଠାନ୍ତୁ</button>
+              </div>
+              <div id="formAlert" class="mt-3 text-center"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Social Media Links -->
+    <div class="text-center mt-5" data-aos="fade-up">
+      <h5>ଆମ ସହିତ ଯୋଗାଯୋଗ କରନ୍ତୁ</h5>
+      <a href="https://wa.me/919876543210" target="_blank" class="btn btn-success m-1"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+      <a href="#" class="btn btn-primary m-1"><i class="bi bi-facebook"></i> Facebook</a>
+      <a href="#" class="btn btn-info m-1"><i class="bi bi-twitter-x"></i> Twitter</a>
+      <a href="#" class="btn btn-danger m-1"><i class="bi bi-youtube"></i> YouTube</a>
+    </div>
+
+    <!-- FAQ Accordion -->
+    <div class="mt-5" data-aos="fade-up">
+      <h4 class="text-center mb-3">ପ୍ରଶ୍ନୋତ୍ତର (FAQ)</h4>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="faq1">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+              1. କିପରି ଆମ ସହିତ ଯୋଗାଯୋଗ କରିପାରିବେ?
+            </button>
+          </h2>
+          <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">ତୁମେ ଇମେଲ, ଫୋନ କିମ୍ବା WhatsApp ମାଧ୍ୟମରେ ଯୋଗାଯୋଗ କରିପାରିବ।</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="faq2">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+              2. କିଛି ସରକାରୀ ସାହାଯ୍ୟ ଅଛି କି?
+            </button>
+          </h2>
+          <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">ହଁ, ଗ୍ରାମ ପାଇଁ ବିଭିନ୍ନ ସରକାରୀ ଯୋଜନା ଉପଲବ୍ଧ ଅଛି।</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Brochure Download -->
+    <div class="text-center mt-5" data-aos="fade-up">
+      <a href="files/agrahat_brochure.pdf" class="btn btn-outline-dark btn-lg">
+        <i class="bi bi-file-earmark-arrow-down"></i> ବ୍ରୋଶର୍ ଡାଉନଲୋଡ କରନ୍ତୁ
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center p-3">
+    &copy; 2025 ଆଗ୍ରହତ ଗ୍ରାମ। ସମସ୍ତ ଅଧିକାର ସଂରକ୍ଷିତ।
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    // Form Validation & Success Animation
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      document.getElementById("formAlert").innerHTML = 
+        '<div class="alert alert-success animate__animated animate__fadeIn">✅ ତୁମର ବାର୍ତ୍ତା ସଫଳତାର ସହିତ ପଠାଯାଇଛି!</div>';
+      this.reset();
+    });
+  </script>
+</body>
+</html>

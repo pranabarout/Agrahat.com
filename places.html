@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ସ୍ଥାନଗୁଡିକ - ଆଗ୍ରହତ</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            font-family: 'Noto Sans Oriya', sans-serif;
+            background: linear-gradient(135deg, #87CEEB, #E5E5E5);
+            min-height: 100vh;
+        }
+
+
+        .container {
+            padding: 20px;
+            perspective: 1000px;
+        }
+
+        h2 {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 40px;
+            color: #14532d;
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) rotateX(5deg) rotateY(5deg);
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .card:hover::before {
+            left: 100%;
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+            transition: transform 0.4s ease;
+        }
+
+        .card:hover .card-img-top {
+            transform: scale(1.05) rotate(1deg);
+        }
+
+        h5 {
+            color: #2c3e50;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #34495e;
+            line-height: 1.6;
+        }
+
+        .footer {
+            box-shadow: 0 -4px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 300px;
+            height: 300px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            animation: ripple 1s ease-out;
+        }
+        
+        footer a:hover {
+           color: #ffc107;
+            transition: 0.3s;
+          }
+
+
+        @keyframes ripple {
+            from {
+                transform: translate(-50%, -50%) scale(0);
+                opacity: 1;
+            }
+            to {
+                transform: translate(-50%, -50%) scale(2);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="fas fa-leaf me-2"></i>
+                <span>ଆଗ୍ରାହାଟ</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home me-2"></i>ଘର
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-info-circle me-2"></i>ଗାଁ ବିଷୟରେ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="places.html">
+                            <i class="fas fa-map-marker-alt me-2"></i>ସ୍ଥାନଗୁଡିକ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">
+                            <i class="fas fa-images me-2"></i>ଗ୍ୟାଲେରୀ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope me-2"></i>ସମ୍ପର୍କ
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Places Section -->
+    <section class="container my-5">
+        <h2>ଗ୍ରାମର ପ୍ରମୁଖ ସ୍ଥାନଗୁଡିକ</h2>
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="/Users/pranabarout/Desktop/website-village/2021-01-28 (1).jpg" alt="ଜଗନ୍ନାଥ ମନ୍ଦିର" class="card-img-top">
+                    <div class="card-body">
+                        <h5>1. ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର</h5>
+                        <p>ଗ୍ରାମର ପ୍ରାଚୀନ ଏବଂ ପବିତ୍ର ମନ୍ଦିର। ଏଠିରେ ପ୍ରତିବର୍ଷ ରଥଯାତ୍ରା ଉତ୍ସବ ହୁଏ।</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="images/school_3d.jpg" alt="ଗ୍ରାମ ପାଠଶାଳା" class="card-img-top">
+                    <div class="card-body">
+                        <h5>2. ଗ୍ରାମ ପାଠଶାଳା</h5>
+                        <p>ସ୍ଥାନୀୟ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ଏକ ସ୍ୱାସ୍ଥ୍ୟ ଓ ଶିକ୍ଷା କେନ୍ଦ୍ର।</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="images/ayurvedic_hospital_3d.jpg" alt="ଆୟୁର୍ବେଦ ଚିକିତ୍ସାଳୟ" class="card-img-top">
+                    <div class="card-body">
+                        <h5>3. ଆୟୁର୍ବେଦ ଚିକିତ୍ସାଳୟ</h5>
+                        <p>ସ୍ଥାନୀୟ ଲୋକଙ୍କ ପାଇଁ ଆୟୁର୍ବେଦ ଚିକିତ୍ସା ସେବା ମିଳିଥାଏ।</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <img src="images/water_conservation_3d.jpg" alt="ଜଳସଂରକ୍ଷଣ" class="card-img-top">
+                    <div class="card-body">
+                        <h5>4. ଜଳସଂରକ୍ଷଣ ଜିଲ୍ଲା</h5>
+                        <p>ଗ୍ରାମର ମୁଖ୍ୟ ପାନୀୟ ଜଳ ଉତ୍ସ। ପରିସ୍କୃତ ଓ ଚିତ୍ତାକର୍ଷକ।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Footer -->
+<footer class="bg-dark text-white pt-5 pb-4">
+  <div class="container text-center text-md-left">
+    <div class="row text-center text-md-left">
+
+      <!-- Column 1: About -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">About Us</h5>
+        <p>
+          We are dedicated to serving the community of Agrahat. Explore our village, history, culture, and future plans.
+        </p>
+      </div>
+
+      <!-- Column 2: Links -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+        <p><a href="index.html" class="text-white" style="text-decoration: none;">Home</a></p>
+        <p><a href="about.html" class="text-white" style="text-decoration: none;">About</a></p>
+        <p><a href="contact.html" class="text-white" style="text-decoration: none;">Contact</a></p>
+        <p><a href="feedback.html" class="text-white" style="text-decoration: none;">Feedback</a></p>
+      </div>
+
+      <!-- Column 3: Contact -->
+      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+        <p><i class="fas fa-home mr-3"></i> Agrahat, Odisha, India</p>
+        <p><i class="fas fa-envelope mr-3"></i> info@agrahat.in</p>
+        <p><i class="fas fa-phone mr-3"></i> +91 9876543210</p>
+      </div>
+
+      <!-- Column 4: Social Media -->
+      <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+        <a href="#" class="text-white me-4"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-white me-4"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-white me-4"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-white me-4"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+    <hr class="mb-4">
+
+    <div class="row align-items-center">
+      <div class="col-md-7 col-lg-8">
+        <p>© 2025 Agrahat Village Website | Designed by Pranaba Rout</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
